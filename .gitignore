@@ -2,6 +2,12 @@
 __pycache__/
 *.py[codz]
 *$py.class
+artifacts/ner_phobert/
+data/features/
+*.safetensors
+*.bin
+*.npz
+.ipynb_checkpoints/
 
 # C extensions
 *.so
