@@ -3,13 +3,12 @@ app/streamlit_app.py
 Giao diện Streamlit cho hệ thống NER & Relation Extraction mảng Văn học tiếng Việt.
 Chạy từ thư mục gốc: streamlit run app/streamlit_app.py
 """
-
+#python -m streamlit run app/streamlit_app.py
 import html
 import sys
 from collections import defaultdict
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
-
 import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
@@ -30,7 +29,6 @@ from app.mock_inference import DEMO_SAMPLES
 # ==================== CẤU HÌNH KHÓA CỨNG ====================
 st.set_page_config(
     page_title="VN-Lit Knowledge Graph | NER & RE Văn học Việt",
-    page_icon="📚",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -322,7 +320,7 @@ def on_sample_change() -> None:
 
 # ==================== KHU VỰC A: SIDEBAR ĐIỀU KHIỂN ====================
 with st.sidebar:
-    st.header("⚙️ Cấu hình hệ thống")
+    st.header("Cấu hình hệ thống")
 
     selected_model_label = st.selectbox(
         "Chọn mô hình trích xuất quan hệ (RE)",
@@ -344,14 +342,14 @@ with st.sidebar:
     # Nạp & cache pipeline 1 lần duy nhất cho mỗi mô hình
     pipeline_obj = get_cached_pipeline(selected_model_key)
     mode_badge = (
-        "🧪 Chế độ giả lập (Mock Data)"
+        "Chế độ giả lập (Mock Data)"
         if isinstance(pipeline_obj, dict) and pipeline_obj.get("mode") == "mock"
-        else "🚀 Mô hình thực tế (PhoBERT + RE)"
+        else "Mô hình thực tế (PhoBERT + RE)"
     )
     st.caption(f"Trạng thái backend: **{mode_badge}**")
 
     st.divider()
-    st.subheader("🎨 Chú giải màu thực thể (NER)")
+    st.subheader("Chú giải màu thực thể (NER)")
     for lbl, hex_color in LABEL_COLORS.items():
         desc = LABEL_DESCRIPTIONS[lbl]
         st.markdown(
@@ -365,17 +363,13 @@ with st.sidebar:
         )
 
     st.divider()
-    st.subheader("🔗 Lược đồ quan hệ (IRE)")
+    st.subheader("Lược đồ quan hệ (IRE)")
     for rel_name, schema in RELATION_DESCRIPTIONS.items():
         st.markdown(f"- **`{rel_name}`**: `{schema}`")
 
 
 # ==================== TIÊU ĐỀ CHÍNH ====================
-st.title("📚 Đồ thị Tri thức Văn học tiếng Việt (NER & IRE)")
-st.caption(
-    "Nhập câu hoặc đoạn điểm sách (1–4 câu) để nhận diện 5 loại thực thể văn học và "
-    "xây dựng đồ thị tri thức có hướng theo 4 quan hệ chuẩn."
-)
+st.title("Đồ thị Tri thức Văn học tiếng Việt (NER & IRE)")
 
 # ==================== KHU VỰC B: ĐẦU VÀO & BỘ CÂU MẪU ====================
 st.subheader("1. Văn bản đầu vào & Bộ câu mẫu")
@@ -405,7 +399,7 @@ raw_text = st.text_area(
 
 col_btn, _ = st.columns([1, 4])
 with col_btn:
-    analyze_clicked = st.button("🔍 Phân tích", type="primary", use_container_width=True)
+    analyze_clicked = st.button("Phân tích", type="primary", use_container_width=True)
 
 if analyze_clicked:
     st.session_state.last_analyzed_text = raw_text
@@ -456,7 +450,7 @@ else:
 st.divider()
 st.subheader("3. Trích xuất quan hệ (IRE) & Đồ thị Tri thức")
 
-tab_table, tab_kg = st.tabs(["📋 Bảng Quan hệ (IRE)", "🕸️ Sơ đồ Đồ thị Tri thức (Knowledge Graph)"])
+tab_table, tab_kg = st.tabs(["Bảng Quan hệ (IRE)", "Sơ đồ Đồ thị Tri thức (Knowledge Graph)"])
 
 with tab_table:
     if not entities:
@@ -496,4 +490,4 @@ with tab_table:
 
 with tab_kg:
     if not entities:
-        st.info("Không có thực thể nào để khởi tạo đỉnh
+        st.info("Không có thực thể nào để khởi tạo đỉnh")
