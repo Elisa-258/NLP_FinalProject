@@ -1,0 +1,23 @@
+# Core Deep Learning & Vietnamese NLP (NER + PhoBERT Feature Extraction)
+torch
+transformers
+pyvi
+numpy
+
+# Machine Learning, Benchmark & Evaluation
+scikit-learn
+xgboost
+joblib
+seqeval
+
+# Interactive Demo & Knowledge Graph
+streamlit
+pandas
+pyvis
+
+# Data Collection, Preprocessing & EDA Charts
+requests
+beautifulsoup4
+underthesea
+matplotlib
+seaborn
