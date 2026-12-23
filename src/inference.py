@@ -22,23 +22,19 @@ DEFAULT_RE_DIR = ROOT / "artifacts/re_models"
 MAX_LEN = 256
 RE_LABELS = ["NO_RELATION", "WRITTEN_BY", "PUBLISHED_IN", "APPEARS_IN", "SET_IN"]
 
-# Ánh xạ quan hệ dương theo loại thực thể head -> tail.
-# CHAR->LOC và CHAR->TIME vẫn là cặp ứng viên trong re_features.py,
-# nhưng chỉ được phép dự đoán NO_RELATION.
+# Ánh xạ quan hệ dương theo loại thực thể head -> tail
 ALLOWED_SCHEMA = {
     ("WORK", "AUTHOR"): {"WRITTEN_BY"},
     ("WORK", "TIME"): {"PUBLISHED_IN"},
     ("CHAR", "WORK"): {"APPEARS_IN"},
     ("WORK", "LOC"): {"SET_IN"},
     ("CHAR", "LOC"): set(),
-    ("CHAR", "TIME"): set(),
-}
+    ("CHAR", "TIME"): set()}
 
 SENTENCE_BOUNDARY = re.compile(r"([.!?…]+[\"'”’»）)\]]*)(\s+)|(\r?\n)+")
 
-
+#Kiến trúc phải khớp tuyệt đối với MLP trong benchmark.py
 class MLP(nn.Module):
-    """Kiến trúc phải khớp tuyệt đối với MLP trong benchmark.py."""
     def __init__(self, d_in, hidden=32, n_classes=5):
         super().__init__()
         self.net = nn.Sequential(
@@ -46,12 +42,10 @@ class MLP(nn.Module):
             nn.BatchNorm1d(hidden),
             nn.ReLU(),
             nn.Dropout(0.4),
-            nn.Linear(hidden, n_classes)
-        )
+            nn.Linear(hidden, n_classes))
 
     def forward(self, x):
         return self.net(x)
-
 
 def repair_bio(tags):
     fixed, previous = [], None
@@ -67,9 +61,8 @@ def repair_bio(tags):
         previous = label
     return fixed
 
-
+#Giải mã BIO, giữ tọa độ theo câu và score trung bình theo span
 def decode_bio_to_spans(text, word_spans, tags, token_scores):
-    """Giải mã BIO, giữ tọa độ theo câu và score trung bình theo span."""
     tags = repair_bio(tags)
     entities, active, first = [], None, None
 
@@ -81,8 +74,7 @@ def decode_bio_to_spans(text, word_spans, tags, token_scores):
             "end": end,
             "text": text[start:end],
             "label": active,
-            "score": round(float(np.mean(token_scores[first:last + 1])), 4)
-        })
+            "score": round(float(np.mean(token_scores[first:last + 1])), 4)})
 
     for i, tag in enumerate(tags + ["O"]):
         if tag == "O":
@@ -97,9 +89,8 @@ def decode_bio_to_spans(text, word_spans, tags, token_scores):
             active, first = label, i
     return entities
 
-
+#Tách câu nhưng vẫn giữ offset chính xác trên raw_text ban đầu
 def split_sentences_with_offsets(text):
-    """Tách câu nhưng vẫn giữ offset chính xác trên raw_text ban đầu."""
     parts, cursor = [], 0
 
     def append_part(start, end):
@@ -156,8 +147,6 @@ class LiteraryPipeline:
         self.re_encoder = AutoModel.from_pretrained(MODEL_NAME).to(self.device).eval()
         self.re_encoder.requires_grad_(False)
 
-        # re_features.py trong notebook hiện comment import encode_text.
-        # Bind đúng hàm đã dùng để encode NER, tránh NameError khi trích RE features.
         re_features.encode_text = encode_text
         self.extract_sentence_pair_features = re_features.extract_sentence_pair_features
         self.valid_type_pairs = set(re_features.VALID_TYPE_PAIRS)
@@ -293,8 +282,7 @@ class LiteraryPipeline:
                     **local,
                     "sentence_id": sentence_id,
                     "start": local["start"] + sent_offset,
-                    "end": local["end"] + sent_offset
-                }
+                    "end": local["end"] + sent_offset}
 
             all_entities.extend(absolute_by_id[e["id"]] for e in local_entities)
             if len(local_entities) < 2:
@@ -302,8 +290,7 @@ class LiteraryPipeline:
 
             X_sem, X_struct, _, pair_rows = self.extract_sentence_pair_features(
                 sent_text, local_entities, self.re_encoder, self.tokenizer,
-                self.device, relations_map=None, meta={"sentence_id": sentence_id}
-            )
+                self.device, relations_map=None, meta={"sentence_id": sentence_id})
             if not pair_rows:
                 continue
 
@@ -345,19 +332,16 @@ class LiteraryPipeline:
                     "tail_start": tail["start"],
                     "tail_end": tail["end"],
                     "label": self.re_labels[int(pred_id)],
-                    "score": round(score, 4)
-                })
+                    "score": round(score, 4)})
 
         return {"text": raw_text, "entities": all_entities, "relations": all_relations}
 
-
+#Factory để Streamlit bọc bằng @st.cache_resource
 def load_pipeline(ner_dir=DEFAULT_NER_DIR, re_dir=DEFAULT_RE_DIR, device=None):
-    """Factory để Streamlit bọc bằng @st.cache_resource."""
     return LiteraryPipeline(ner_dir=ner_dir, re_dir=re_dir, device=device)
 
-
+#Chạy 4 case nghiệm thu qua cả 4 RE models và kiểm tra JSON Contract
 def smoke_test_pipeline(pipeline, examples, conf_threshold=0.5):
-    """Chạy 4 ca nghiệm thu qua cả 4 RE models và kiểm tra JSON Contract."""
     required = {"ove_multi_relation", "stoner_ambiguity", "long_sentence", "LIT_0552"}
     missing = required - set(examples)
     if missing:
