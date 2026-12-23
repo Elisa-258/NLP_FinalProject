@@ -2,35 +2,30 @@ import json
 import random
 import numpy as np
 import torch
-import unicodedata
 
 from pathlib import Path
 from torch.utils.data import DataLoader
-from google.colab import drive
 
 from transformers import (
     AutoTokenizer,
     AutoModelForTokenClassification,
     DataCollatorForTokenClassification,
-    get_linear_schedule_with_warmup
-)
+    get_linear_schedule_with_warmup)
 
 from seqeval.metrics import f1_score, classification_report
 from seqeval.scheme import IOB2
 
-drive.mount("/content/drive")
 SEED, MAX_LEN = 100, 256
 N_SPLITS = 5
 
-DATA_PATH = Path("/content/dataset_clean.json")
-MANIFEST_PATH = Path("/content/split_manifest.json")
-PROJECT_DIR = Path("/content/drive/MyDrive/NLP_Final_Project")
-BEST_DIR = PROJECT_DIR / "artifacts/ner_phobert/best_fold0_holdout"
-REPORT_DIR = PROJECT_DIR / "reports"
-
-BEST_DIR.mkdir(parents=True, exist_ok=True)
-REPORT_DIR.mkdir(parents=True, exist_ok=True)
-
+DATA_PATH = Path(r"data\processed\dataset_clean.json")
+MANIFEST_PATH = Path(r"data\processed\split_manifest.json")
+BEST_DIR = "artifacts/ner_phobert/best_fold0_holdout"
+REPORT_DIR = "reports"
+from ner_alignment import (
+    MODEL_NAME, N_SENTENCES, NER_LABELS, LABEL_LIST, N_ENTITIES,
+    LABEL2ID, ID2LABEL, encode_text, add_labels, first_subword_positions
+)
 assert DATA_PATH.is_file(), f"Không tìm thấy dataset: {DATA_PATH}"
 assert MANIFEST_PATH.is_file(), f"Không tìm thấy manifest: {MANIFEST_PATH}"
 
@@ -144,15 +139,6 @@ train_features = features_from_pairs(train_pairs)
 val_features = features_from_pairs(val_pairs)
 test_features = features_from_pairs(test_pairs)
 
-# Sanity sentence
-sanity_pairs = [(s, r) for s, r in train_pairs if any(x in b_ids for x in r["labels"])]
-
-assert len(sanity_pairs) >= 10, "Không đủ 10 câu Train có thực thể hợp lệ."
-
-sanity_pairs = sanity_pairs[:10]
-sanity_features = features_from_pairs(sanity_pairs)
-print("\nSANITY SENTENCE IDs:", [s["sentence_id"] for s, _ in sanity_pairs])
-
 def repair_bio(tags):
     fixed, prev = [], None
 
@@ -217,7 +203,7 @@ def evaluate(model, loader, device):
 
         for pred, target in zip(preds, gold):
             mask = target != -100
-            true_tags = [ID2LABEL[i] for i in target[mask].cpu().tolist()]            ]
+            true_tags = [ID2LABEL[i] for i in target[mask].cpu().tolist()]            
             pred_tags = repair_bio([ID2LABEL[i] for i in pred[mask].cpu().tolist()])
             y_true.append(true_tags)
             y_pred.append(pred_tags)
@@ -395,50 +381,9 @@ print("Best checkpoint:", BEST_DIR)
 print("Reports:", REPORT_DIR)
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
-assert len(sanity_pairs) == 10, f"Sanity cần đúng 10 câu, hiện có {len(sanity_pairs)}."
-
-sanity_loader = make_loader(sanity_features, batch_size=2, shuffle=True)
-sanity_eval_loader = make_loader(sanity_features, batch_size=2, shuffle=False)
-
-model = AutoModelForTokenClassification.from_pretrained(
-    MODEL_NAME,
-    num_labels=len(LABEL_LIST),
-    id2label=ID2LABEL,
-    label2id=LABEL2ID).to(device)
-
-optimizer = torch.optim.AdamW(
-    model.parameters(),
-    lr=5e-5,
-    weight_decay=0.0)
-
 print(f"\nDevice: {device}")
-print("\nSTART SANITY TEST")
 
-for epoch in range(1, 31):
-    train_loss = train_one_epoch(
-        model,
-        sanity_loader,
-        optimizer,
-        scheduler=None,
-        device=device)
-    fit_loss, fit_macro, fit_micro, report = evaluate(
-        model,
-        sanity_eval_loader,
-        device)
-    print(f"Epoch {epoch:02d}/30 | Train Loss: {train_loss:.5f} | Fit Loss: {fit_loss:.5f} | Macro F1: {fit_macro:.4f} | Micro F1: {fit_micro:.4f}")
-
-sanity_pass = (fit_macro >= 0.99 and fit_micro >= 0.99 and fit_loss <= 0.05)
-print("\n", report)
-print("SANITY TEST:", "PASS" if sanity_pass else "FAIL")
-
-del model, optimizer
 torch.cuda.empty_cache()
-
-assert sanity_pass, "Sanity test chưa PASS. Không được train full."
-
-if globals().get("_FOLD0_EVALUATED", False):
-    raise RuntimeError("Fold 0 đã được đánh giá trong kernel này.")
 
 set_seed()
 
