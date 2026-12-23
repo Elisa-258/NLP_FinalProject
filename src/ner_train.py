@@ -512,6 +512,7 @@ with open(history_path, "w", encoding="utf-8") as f:
 print(f"\nBEST EPOCH: {best_epoch} | Val Macro F1: {best_macro:.4f} | Val Micro F1: {best_micro:.4f}")
 
 best_model = AutoModelForTokenClassification.from_pretrained(BEST_DIR).to(device)
+
 test_metrics, fold0_predictions = evaluate_fold0_once(
     best_model,
     test_records,
