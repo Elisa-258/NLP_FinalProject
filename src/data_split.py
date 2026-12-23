@@ -15,7 +15,7 @@ warnings.filterwarnings("ignore", message="The least populated class")
 
 def normalize(title):
     return " ".join(unicodedata.normalize("NFC", title).lower().split())
-with open("dataset_clean.json", encoding="utf-8") as f:
+with open(r"data\processed\dataset_clean.json", encoding="utf-8") as f:
     data = json.load(f)
 
 #doc_id

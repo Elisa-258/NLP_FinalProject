@@ -7,7 +7,7 @@ from pathlib import Path
 from pyvi import ViTokenizer
 from transformers import AutoTokenizer
 
-DATA_PATH = Path("/content/drive/MyDrive/NLP_Final_Project/data/processed/dataset_clean.json")  # chạy từ thư mục gốc dự án
+DATA_PATH = Path(r"data\processed\dataset_clean.json")  
 MODEL_NAME = "vinai/phobert-base"
 N_SENTENCES, N_ENTITIES = 1003, 958
 
@@ -133,7 +133,7 @@ def main():
             results[s["sentence_id"]] = add_labels(encoding, s["text"], s["entities"])
         except ValueError as e:
             errors.append(f"{s['sentence_id']}: {e}")
-    print(f"CỔNG 1: {len(results)}/{len(data)} câu khớp, {len(errors)} lỗi")
+    print(f"CHECK 1:{len(results)}/{len(data)} câu khớp, {len(errors)} lỗi")
     assert not errors, "\n".join(errors)
 
     #kiểm tra độ dài, mỗi từ không bị cắt có đúng 1 nhãn
@@ -150,15 +150,15 @@ def main():
     b_ids = {i for l, i in LABEL2ID.items() if l.startswith("B-")}
     n_b = sum(x in b_ids for r in results.values() for x in r["labels"])
     n_gold = sum(len(s["entities"]) for s in data)
-    print(f"\nCỔNG 2: B- = {n_b}, thực thể gốc = {n_gold}, EDA = {N_ENTITIES}")
+    print(f"\nCHECK 2: B- = {n_b}, thực thể gốc = {n_gold}, EDA = {N_ENTITIES}")
     issues = [(sid, *x) for sid, r in results.items() for x in r["boundary_issues"]]
     print(f"Thực thể lệch biên token: {len(issues)}")
     for sid, gold, got in issues:
         print(f"  {sid}: gốc={gold!r} | theo token={got!r}")
-    assert n_b == n_gold == N_ENTITIES, "CỔNG 2 FAIL"
-    print("CỔNG 2: PASS")
+    assert n_b == n_gold == N_ENTITIES, "CHECK 2 FAIL"
+    print("CHECK 2: PASS")
 
-    print("\nCỔNG 3: seg_token | text[start:end] | bio_tag | subwords")
+    print("\nCHECK 3: seg_token | text[start:end] | bio_tag | subwords")
     for s in pick_hard_sentences(data):
         r = results[s["sentence_id"]]
         tags = {r["word_idx_map"][k]: ID2LABEL[r["labels"][k]] for k in first_subword_positions(r["word_idx_map"])}
