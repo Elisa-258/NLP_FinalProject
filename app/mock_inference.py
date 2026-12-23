@@ -1,11 +1,6 @@
-"""
-app/mock_inference.py
-Mô phỏng hợp đồng giao tiếp khớp hoàn toàn với src/inference.py (LiteraryPipeline).
-"""
-
 from typing import Any, Dict, List
 
-# ==================== 4 CÂU MẪU CHIẾN LƯỢC ====================
+# 4 câu mẫu
 DEMO_SAMPLES: Dict[str, Dict[str, str]] = {
     "standard": {
         "name": "1. Ca tiêu chuẩn đa quan hệ (Ove)",
@@ -44,7 +39,7 @@ DEMO_SAMPLES: Dict[str, Dict[str, str]] = {
     },
 }
 
-# Hệ số tinh chỉnh giả lập cho cả khóa ngắn (xgb, lr) lẫn khóa dài (xgboost, logistic_regression)
+# Hệ số tinh chỉnh giả lập cho các mô hình xgb, lr, xgb, lr
 _MODEL_SCORE_SHIFT = {
     "mlp": 0.00,
     "xgb": -0.02,
@@ -55,7 +50,7 @@ _MODEL_SCORE_SHIFT = {
     "best": 0.00,
 }
 
-# ==================== MOCK OUTPUT CHUẨN JSON CONTRACT ====================
+# Mock output theo JSON contract
 _MOCK_DB: Dict[str, Dict[str, Any]] = {
     DEMO_SAMPLES["standard"]["text"]: {
         "entities": [
@@ -186,9 +181,8 @@ _MOCK_DB: Dict[str, Dict[str, Any]] = {
     },
 }
 
-
+#Đồng bộ cấu trúc với inference thật
 class MockLiteraryPipeline(dict):
-    """Kế thừa dict để giữ nguyên cơ chế nhận diện badge 'mock' trên Streamlit, đồng thời có .predict() như LiteraryPipeline."""
 
     def __init__(self, ner_dir=None, re_dir=None, device=None):
         super().__init__(mode="mock", status="ready")
