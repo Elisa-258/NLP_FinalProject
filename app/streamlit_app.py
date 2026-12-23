@@ -1,9 +1,8 @@
 """
 app/streamlit_app.py
 Giao diện Streamlit cho hệ thống NER & Relation Extraction mảng Văn học tiếng Việt.
-Chạy từ thư mục gốc: streamlit run app/streamlit_app.py
+Chạy từ thư mục gốc: python -m streamlit run app/streamlit_app.py
 """
-#python -m streamlit run app/streamlit_app.py
 import html
 import sys
 from collections import defaultdict
@@ -13,22 +12,11 @@ import pandas as pd
 import streamlit as st
 import streamlit.components.v1 as components
 
-# Đảm bảo import được cả app.* lẫn src.* dù chạy từ thư mục gốc hay thư mục app/
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
+from src.inference import load_pipeline
 
-# ==============================================================================
-# >>> ĐỔI ĐÚNG 1 DÒNG DƯỚI ĐÂY KHI GHÉP MODEL THẬT (src/inference.py) <<<
-from app.mock_inference import load_pipeline, predict
-# from src.inference import load_pipeline, predict
-# ==============================================================================
-
-from app.mock_inference import DEMO_SAMPLES
-
-# ==================== CẤU HÌNH KHÓA CỨNG ====================
+# Cấu hình 
 st.set_page_config(
-    page_title="VN-Lit Knowledge Graph | NER & RE Văn học Việt",
+    page_title="VN-Lit Knowledge Graph",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -51,12 +39,11 @@ LABEL_DESCRIPTIONS: Dict[str, str] = {
 }
 
 # Danh sách 4 mô hình RE (3 ML + 1 DL)
-# TODO: Cập nhật mô hình đứng đầu ("best") sau khi chốt bảng Macro-F1 thực nghiệm
 RE_MODELS: Dict[str, str] = {
-    "MLP (Mặc định — Best Macro-F1)": "mlp",
-    "XGBoost": "xgboost",
+    "MLP": "mlp",
+    "XGBoost": "xgb",
     "SVM": "svm",
-    "Logistic Regression": "logistic_regression",
+    "Logistic Regression": "lr",
 }
 
 RELATION_DESCRIPTIONS: Dict[str, str] = {
@@ -67,19 +54,19 @@ RELATION_DESCRIPTIONS: Dict[str, str] = {
 }
 
 
-# ==================== CACHE NẠP MÔ HÌNH ====================
+# Nạp mô hình 
 @st.cache_resource(show_spinner="Đang nạp PhoBERT NER & mô hình phân loại quan hệ...")
-def get_cached_pipeline(re_model_name: str) -> Any:
-    """Chỉ nạp mô hình 1 lần cho mỗi model_name trong suốt phiên chạy Streamlit."""
-    return load_pipeline(re_model_name=re_model_name)
+def get_cached_pipeline() -> Any:
+    return load_pipeline()
 
 
-# ==================== HÀM RENDER HIGHLIGHT NER (OFFSET-SAFE) ====================
+@st.cache_data(show_spinner="Đang phân tích văn bản...")
+def run_predict(text: str, model_key: str, _pipeline: Any) -> Dict[str, Any]:
+    return _pipeline.predict(text, model_name=model_key, conf_threshold=0.0)
+
+
+# Hàm render
 def build_ner_highlight_html(raw_text: str, entities: List[Dict[str, Any]]) -> str:
-    """
-    Tô màu thực thể bằng lát cắt tọa độ [prev_end:start] + html.escape.
-    Tuyệt đối KHÔNG dùng str.replace để tránh bôi nhầm thực thể lặp/đa nghĩa và tránh vỡ HTML.
-    """
     sorted_ents = sorted(
         entities,
         key=lambda e: (int(e.get("start", 0)), -int(e.get("end", 0))),
@@ -150,7 +137,10 @@ def build_ner_highlight_html(raw_text: str, entities: List[Dict[str, Any]]) -> s
     )
 
 
-# ==================== HÀM VẼ ĐỒ THỊ TRI THỨC (PYVIS) ====================
+# Vẽ hàm độ thị trí thức bằng Pyvis
+KG_HEIGHT = 720  # px; chiều cao canvas đồ thị, iframe được cộng thêm phần viền
+
+
 def build_knowledge_graph_html(
     entities: List[Dict[str, Any]],
     relations: List[Dict[str, Any]],
@@ -165,7 +155,7 @@ def build_knowledge_graph_html(
     from pyvis.network import Network
 
     net = Network(
-        height="480px",
+        height=f"{KG_HEIGHT}px",
         width="100%",
         directed=True,
         bgcolor="#FFFFFF",
@@ -232,7 +222,7 @@ def build_knowledge_graph_html(
         node_id_lookup[key] = nid
         color = LABEL_COLORS.get(info["label"], "#4B5563")
         deg = degree[key]
-        node_size = 18 + min(deg * 5, 22)  # Kích thước tỷ lệ nhẹ theo số cạnh
+        node_size = 28 + min(deg * 6, 26)  # Kích thước tỷ lệ nhẹ theo số cạnh
 
         hover_title = (
             f"{info['display']} [{info['label']}]\n"
@@ -251,7 +241,7 @@ def build_knowledge_graph_html(
             },
             size=node_size,
             shape="dot",
-            font={"size": 13, "color": "#111827", "face": "Inter, Arial, sans-serif"},
+            font={"size": 16, "color": "#111827", "face": "Inter, Arial, sans-serif"},
         )
 
     # 4. Thêm cạnh có hướng Subject -> Object
@@ -265,7 +255,7 @@ def build_knowledge_graph_html(
             color="#64748B",
             width=1.8,
             font={
-                "size": 11,
+                "size": 13,
                 "align": "top",
                 "color": "#334155",
                 "background": "#FFFFFF",
@@ -280,13 +270,13 @@ def build_knowledge_graph_html(
           "physics": {
             "enabled": true,
             "barnesHut": {
-              "gravitationalConstant": -4500,
-              "centralGravity": 0.25,
-              "springLength": 165,
+              "gravitationalConstant": -12000,
+              "centralGravity": 0.15,
+              "springLength": 280,
               "springConstant": 0.04,
               "damping": 0.12
             },
-            "stabilization": {"iterations": 120}
+            "stabilization": {"iterations": 200, "fit": true}
           },
           "interaction": {
             "hover": true,
@@ -299,23 +289,7 @@ def build_knowledge_graph_html(
 
     return net.generate_html(), len(nodes_map), len(edges_map)
 
-
-# ==================== KHỞI TẠO SESSION STATE ====================
-SAMPLE_OPTIONS = {v["name"]: k for k, v in DEMO_SAMPLES.items()}
-SAMPLE_OPTIONS["Tự nhập văn bản..."] = "custom"
-
-if "selected_sample_label" not in st.session_state:
-    first_label = DEMO_SAMPLES["standard"]["name"]
-    st.session_state.selected_sample_label = first_label
-    st.session_state.input_text = DEMO_SAMPLES["standard"]["text"]
-    st.session_state.last_analyzed_text = DEMO_SAMPLES["standard"]["text"]
-
-
-def on_sample_change() -> None:
-    chosen_key = SAMPLE_OPTIONS[st.session_state.selected_sample_label]
-    if chosen_key != "custom":
-        st.session_state.input_text = DEMO_SAMPLES[chosen_key]["text"]
-        st.session_state.last_analyzed_text = DEMO_SAMPLES[chosen_key]["text"]
+st.session_state.setdefault("last_analyzed_text", "")
 
 
 # ==================== KHU VỰC A: SIDEBAR ĐIỀU KHIỂN ====================
@@ -339,14 +313,12 @@ with st.sidebar:
         help="Ẩn các quan hệ có xác suất dự đoán thấp hơn ngưỡng này.",
     )
 
-    # Nạp & cache pipeline 1 lần duy nhất cho mỗi mô hình
-    pipeline_obj = get_cached_pipeline(selected_model_key)
-    mode_badge = (
-        "Chế độ giả lập (Mock Data)"
-        if isinstance(pipeline_obj, dict) and pipeline_obj.get("mode") == "mock"
-        else "Mô hình thực tế (PhoBERT + RE)"
-    )
-    st.caption(f"Trạng thái backend: **{mode_badge}**")
+    try:
+        pipeline_obj = get_cached_pipeline()
+    except FileNotFoundError as e:  # thiếu artifacts/ -> báo rõ thay vì văng traceback
+        st.error(str(e))
+        st.stop()
+    st.caption("Trạng thái backend: **Mô hình thực tế (PhoBERT + RE)**")
 
     st.divider()
     st.subheader("Chú giải màu thực thể (NER)")
@@ -367,28 +339,10 @@ with st.sidebar:
     for rel_name, schema in RELATION_DESCRIPTIONS.items():
         st.markdown(f"- **`{rel_name}`**: `{schema}`")
 
-
-# ==================== TIÊU ĐỀ CHÍNH ====================
 st.title("Đồ thị Tri thức Văn học tiếng Việt (NER & IRE)")
 
-# ==================== KHU VỰC B: ĐẦU VÀO & BỘ CÂU MẪU ====================
-st.subheader("1. Văn bản đầu vào & Bộ câu mẫu")
-
-col_sample, col_info = st.columns([2, 3])
-with col_sample:
-    st.selectbox(
-        "Chọn văn bản mẫu trình diễn",
-        options=list(SAMPLE_OPTIONS.keys()),
-        key="selected_sample_label",
-        on_change=on_sample_change,
-    )
-
-current_sample_key = SAMPLE_OPTIONS[st.session_state.selected_sample_label]
-with col_info:
-    if current_sample_key != "custom":
-        st.info(f"**Mục tiêu ca kiểm thử:** {DEMO_SAMPLES[current_sample_key]['description']}")
-    else:
-        st.info("Nhập tự do 1–4 câu văn học tiếng Việt rồi bấm **Phân tích**.")
+# ==================== KHU VỰC B: ĐẦU VÀO ====================
+st.subheader("1. Văn bản đầu vào")
 
 raw_text = st.text_area(
     "Nhập văn bản tiếng Việt (1 câu hoặc đoạn 2–4 câu)",
@@ -407,19 +361,14 @@ if analyze_clicked:
 text_to_run = (st.session_state.last_analyzed_text or "").strip()
 
 if not text_to_run:
-    st.warning("Vui lòng nhập văn bản hoặc chọn một câu mẫu phía trên rồi nhấn **Phân tích**.")
+    st.warning("Vui lòng nhập văn bản rồi nhấn **Phân tích**.")
     st.stop()
 
 # ==================== GỌI BACKEND QUA HỢP ĐỒNG CỐ ĐỊNH ====================
-result = predict(
-    raw_text=text_to_run,
-    model_name=selected_model_key,
-    conf_threshold=conf_threshold,
-)
+result = run_predict(text_to_run, selected_model_key, pipeline_obj)
 
 display_text = result.get("text", text_to_run)
 entities = result.get("entities", [])
-# Lọc phòng vệ lần cuối ở frontend (loại NO_RELATION & áp dụng conf_threshold)
 relations = [
     r
     for r in result.get("relations", [])
@@ -438,10 +387,7 @@ st.divider()
 st.subheader("2. Kết quả nhận diện thực thể (NER)")
 
 if not entities:
-    st.info(
-        "Không phát hiện thực thể văn học nào trong đoạn văn bản này. "
-        "(Nếu đang chạy bản Mock Data, hãy chọn 1 trong 4 câu mẫu ở mục 1 để xem kết quả giả lập.)"
-    )
+    st.info("Không phát hiện thực thể văn học nào trong đoạn văn bản này.")
 else:
     ner_html = build_ner_highlight_html(display_text, entities)
     st.markdown(ner_html, unsafe_allow_html=True)
@@ -458,7 +404,6 @@ with tab_table:
     elif not relations:
         st.info(
             f"Không tìm thấy quan hệ nào đạt ngưỡng độ tin cậy ≥ **{conf_threshold:.2f}**. "
-            "Điều này là bình thường với các câu bẫy âm tính (Hard Negative) hoặc khi bạn đặt ngưỡng lọc quá cao."
         )
     else:
         df_rel = pd.DataFrame(
@@ -491,3 +436,9 @@ with tab_table:
 with tab_kg:
     if not entities:
         st.info("Không có thực thể nào để khởi tạo đỉnh")
+    elif not relations:
+        st.info("Chưa có quan hệ nào đạt ngưỡng để nối cạnh giữa các đỉnh.")
+    else:
+        kg_html, n_nodes, n_edges = build_knowledge_graph_html(entities, relations)
+        st.caption(f"Đồ thị gồm **{n_nodes}** đỉnh và **{n_edges}** cạnh có hướng (Subject → Object).")
+        components.html(kg_html, height=KG_HEIGHT + 40, width=KG_HEIGHT)

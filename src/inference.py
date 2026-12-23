@@ -7,38 +7,30 @@ import torch
 import torch.nn as nn
 from transformers import AutoModel, AutoModelForTokenClassification, AutoTokenizer
 
-"""
-try:
-    from . import re_features
-    from .ner_alignment import MODEL_NAME, encode_text, first_subword_positions, ID2LABEL
-except ImportError:
-    import re_features
-    from ner_alignment import MODEL_NAME, encode_text, first_subword_positions, ID2LABEL
-"""
+from . import re_features
+from .ner_alignment import MODEL_NAME, encode_text, first_subword_positions, ID2LABEL
 
-ROOT = Path("/content/drive/MyDrive/NLP_Final_Project")
-DEFAULT_NER_DIR = ROOT / "artifacts/ner_phobert/best_fold0_holdout"
-DEFAULT_RE_DIR = ROOT / "artifacts/re_models"
+DEFAULT_NER_DIR = "artifacts/ner_phobert/best_fold0_holdout"
+DEFAULT_RE_DIR = "artifacts/re_models"
 MAX_LEN = 256
 RE_LABELS = ["NO_RELATION", "WRITTEN_BY", "PUBLISHED_IN", "APPEARS_IN", "SET_IN"]
 
-# Ánh xạ quan hệ dương theo loại thực thể head -> tail.
-# CHAR->LOC và CHAR->TIME vẫn là cặp ứng viên trong re_features.py,
-# nhưng chỉ được phép dự đoán NO_RELATION.
+# Quan hệ dương hợp lệ theo loại thực thể head -> tail (schema chốt trong EDA).
+# SET_IN hợp lệ trên 4 cặp; WORK->TIME là cặp nhập nhằng PUBLISHED_IN / SET_IN.
 ALLOWED_SCHEMA = {
     ("WORK", "AUTHOR"): {"WRITTEN_BY"},
-    ("WORK", "TIME"): {"PUBLISHED_IN"},
+    ("WORK", "TIME"): {"PUBLISHED_IN", "SET_IN"},
     ("CHAR", "WORK"): {"APPEARS_IN"},
     ("WORK", "LOC"): {"SET_IN"},
-    ("CHAR", "LOC"): set(),
-    ("CHAR", "TIME"): set(),
+    ("CHAR", "LOC"): {"SET_IN"},
+    ("CHAR", "TIME"): {"SET_IN"},
 }
 
+# Hạn chế đã biết: dấu chấm trong tên viết tắt ("John D. MacDonald", "TP. HCM")
+# bị hiểu là hết câu. Câu mẫu trình diễn cần tránh các tên này.
 SENTENCE_BOUNDARY = re.compile(r"([.!?…]+[\"'”’»）)\]]*)(\s+)|(\r?\n)+")
 
-
 class MLP(nn.Module):
-    """Kiến trúc phải khớp tuyệt đối với MLP trong benchmark.py."""
     def __init__(self, d_in, hidden=32, n_classes=5):
         super().__init__()
         self.net = nn.Sequential(
@@ -156,9 +148,6 @@ class LiteraryPipeline:
         self.re_encoder = AutoModel.from_pretrained(MODEL_NAME).to(self.device).eval()
         self.re_encoder.requires_grad_(False)
 
-        # re_features.py trong notebook hiện comment import encode_text.
-        # Bind đúng hàm đã dùng để encode NER, tránh NameError khi trích RE features.
-        re_features.encode_text = encode_text
         self.extract_sentence_pair_features = re_features.extract_sentence_pair_features
         self.valid_type_pairs = set(re_features.VALID_TYPE_PAIRS)
         if re_features.RE_LABELS != RE_LABELS:
@@ -344,7 +333,7 @@ class LiteraryPipeline:
                     "head_end": head["end"],
                     "tail_start": tail["start"],
                     "tail_end": tail["end"],
-                    "label": self.re_labels[int(pred_id)],
+                    "relation": self.re_labels[int(pred_id)],
                     "score": round(score, 4)
                 })
 
@@ -382,11 +371,10 @@ def smoke_test_pipeline(pipeline, examples, conf_threshold=0.5):
                 if relation["head_id"] not in entity_map or relation["tail_id"] not in entity_map:
                     raise AssertionError(f"{case_name}/{model_name}: relation trỏ tới entity không tồn tại.")
                 pair = (relation["head_label"], relation["tail_label"])
-                if relation["label"] not in ALLOWED_SCHEMA.get(pair, set()):
-                    raise AssertionError(f"{case_name}/{model_name}: vi phạm schema {pair} -> {relation['label']}.")
+                if relation["relation"] not in ALLOWED_SCHEMA.get(pair, set()):
+                    raise AssertionError(f"{case_name}/{model_name}: vi phạm schema {pair} -> {relation['relation']}.")
                 if not 0.0 <= relation["score"] <= 1.0:
                     raise AssertionError(f"{case_name}/{model_name}: RE score ngoài [0, 1].")
             results[(case_name, model_name)] = result
             print(f"PASS: {case_name:20s} | {model_name.upper():4s} | E={len(result['entities']):2d} | R={len(result['relations']):2d}")
     return results
-

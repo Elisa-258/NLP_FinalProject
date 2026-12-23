@@ -1,0 +1,2755 @@
+[
+  {
+    "sentence_id": "LIT_0039",
+    "text": "Qua tùy bút \"Cây\", nhà văn Nhật Koda Aya không chỉ đề cập những loài thực vật mà còn thể hiện mối quan hệ giữa thiên nhiên và con người.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 13,
+        "end": 16,
+        "text": "Cây",
+        "label": "WORK",
+        "score": 0.5919
+      },
+      {
+        "id": "E2",
+        "start": 37,
+        "end": 40,
+        "text": "Aya",
+        "label": "AUTHOR",
+        "score": 0.3629
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0040",
+    "text": "Cây ra mắt năm 1992, sau khi tác giả qua đời.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 15,
+        "end": 19,
+        "text": "1992",
+        "label": "TIME",
+        "score": 0.4308
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0041",
+    "text": "Năm 2023, tác phẩm được chú ý trở lại khi xuất hiện trong phim Perfect Day s của đạo diễn Đức Wim Wenders.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 8,
+        "text": "2023",
+        "label": "TIME",
+        "score": 0.4062
+      },
+      {
+        "id": "E2",
+        "start": 63,
+        "end": 76,
+        "text": "Perfect Day s",
+        "label": "WORK",
+        "score": 0.6468
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0042",
+    "text": "Nam chính Hirayama đã tìm đọc cuốn sách cùng hai tiểu thuyết là Cọ hoang của William Faulkner và Eleven của Patricia Highsmith.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 10,
+        "end": 18,
+        "text": "Hirayama",
+        "label": "AUTHOR",
+        "score": 0.4755
+      },
+      {
+        "id": "E2",
+        "start": 64,
+        "end": 72,
+        "text": "Cọ hoang",
+        "label": "WORK",
+        "score": 0.715
+      },
+      {
+        "id": "E3",
+        "start": 77,
+        "end": 93,
+        "text": "William Faulkner",
+        "label": "AUTHOR",
+        "score": 0.4853
+      },
+      {
+        "id": "E4",
+        "start": 97,
+        "end": 103,
+        "text": "Eleven",
+        "label": "WORK",
+        "score": 0.588
+      },
+      {
+        "id": "E5",
+        "start": 108,
+        "end": 126,
+        "text": "Patricia Highsmith",
+        "label": "AUTHOR",
+        "score": 0.48
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0043",
+    "text": "Tuy chỉ xuất hiện vài giây trên màn ảnh, sách nhanh chóng trở thành hiện tượng.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0044",
+    "text": "Tại Nhật, phiên bản sách bỏ túi (bunko) lập tức \"cháy hàng\" khi phim ra mắt, khiến nhiều người phải tìm kiếm tại các cửa hàng, trang web sách cũ.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 8,
+        "text": "Nhật",
+        "label": "LOC",
+        "score": 0.4309
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0045",
+    "text": "Năm 2024, dịp kỷ niệm 120 năm ngày sinh của nhà văn, loạt sáng tác của bà được tái bản.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 8,
+        "text": "2024",
+        "label": "TIME",
+        "score": 0.3282
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0046",
+    "text": "Trong đó, Cây một lần nữa hết hàng và được nối bản chỉ sau vài ngày.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 10,
+        "end": 13,
+        "text": "Cây",
+        "label": "WORK",
+        "score": 0.6807
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0047",
+    "text": "Hồi tháng 5, Penguin Classics phát hành bản dịch Tree với phần chuyển ngữ của Charlotte Goff.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 78,
+        "end": 92,
+        "text": "Charlotte Goff",
+        "label": "AUTHOR",
+        "score": 0.3968
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0048",
+    "text": "Tháng 11, sách lần đầu đến với độc giả Việt cùng bản dịch của Chi Chi.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 6,
+        "end": 8,
+        "text": "11",
+        "label": "TIME",
+        "score": 0.1999
+      },
+      {
+        "id": "E2",
+        "start": 62,
+        "end": 65,
+        "text": "Chi",
+        "label": "CHAR",
+        "score": 0.4012
+      },
+      {
+        "id": "E3",
+        "start": 66,
+        "end": 69,
+        "text": "Chi",
+        "label": "AUTHOR",
+        "score": 0.3692
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0049",
+    "text": "Tác phẩm gồm 15 tùy bút ghi lại suy nghĩ, tình cảm và hồi ức của Koda Aya khi đứng trước các loài thực vật.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 65,
+        "end": 73,
+        "text": "Koda Aya",
+        "label": "CHAR",
+        "score": 0.4094
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0050",
+    "text": "Đó là những loài cây đặc hữu Nhật Bản, quen thuộc với người nơi đây như bách, tuyết tùng, thông, long não cũng như tử đằng, vân sam Ezo, anh đào.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 29,
+        "end": 37,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.3964
+      },
+      {
+        "id": "E2",
+        "start": 132,
+        "end": 135,
+        "text": "Ezo",
+        "label": "WORK",
+        "score": 0.2974
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0051",
+    "text": "Các bài được đăng dài kỳ trên báo chí từ năm 1971 đến 1984, khi tác giả đã ở tuổi xế chiều.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 45,
+        "end": 49,
+        "text": "1971",
+        "label": "TIME",
+        "score": 0.4229
+      },
+      {
+        "id": "E2",
+        "start": 54,
+        "end": 58,
+        "text": "1984",
+        "label": "TIME",
+        "score": 0.4625
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0052",
+    "text": "Khác với những tác phẩm cùng chủ đề, bà cho thấy cái nhìn trầm tư, bao dung và đầy chiêm nghiệm về cuộc đời, quá khứ, sự sống và cái chết.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0053",
+    "text": "Thay vì chọn quan sát cây cối một cách dễ dàng ở vùng đồng bằng, tác giả \"trèo đèo vượt suối\", vượt qua \"phong ba bão táp\" để đến những nơi mà loài cổ thụ được bảo tồn nguyên bản, có tuổi đời lên đến hàng trăm hoặc hàng nghìn năm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0054",
+    "text": "Chẳng hạn, để quan sát cây tuyết tùng Jomon ở đảo Yakushima, cực nam Nhật Bản, với tuổi đời ước tính từ 2.000 đến hơn 7.000 năm, bà phải vượt qua những điều kiện khắc nghiệt như địa hình đồi núi dốc đứng, mưa bão, trượt lở.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 38,
+        "end": 43,
+        "text": "Jomon",
+        "label": "WORK",
+        "score": 0.3724
+      },
+      {
+        "id": "E2",
+        "start": 50,
+        "end": 59,
+        "text": "Yakushima",
+        "label": "LOC",
+        "score": 0.3048
+      },
+      {
+        "id": "E3",
+        "start": 69,
+        "end": 77,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.4172
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0055",
+    "text": "Tác giả không chỉ ghi lại suy nghĩ về loài cây mà còn tường thuật cả chuyến đi của mình.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0056",
+    "text": "Trong nhiều bài luận, bà kể lại việc được những người trẻ hơn cõng trên lưng thế nào, họ linh hoạt nhảy tránh những vũng nước ra sao.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0057",
+    "text": "Ngoài ra, bà cũng thể hiện tinh thần ham học hỏi từ thế hệ trẻ.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0058",
+    "text": "Bằng khả năng quan sát kết hợp trí tưởng tượng, nhà văn đã có những miêu tả độc đáo.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0059",
+    "text": "Chẳng hạn, ở bài Tấm áo kimono của cây, bà ví vỏ của các loài cây như những bộ kimono của phụ nữ, từ đó đặc tả họa tiết, chất liệu.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 17,
+        "end": 38,
+        "text": "Tấm áo kimono của cây",
+        "label": "WORK",
+        "score": 0.7995
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0060",
+    "text": "Ở thời điểm đã đi qua gần hết đời người, Koda Aya thường hoài niệm về ngày xưa.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 41,
+        "end": 45,
+        "text": "Koda",
+        "label": "CHAR",
+        "score": 0.4374
+      },
+      {
+        "id": "E2",
+        "start": 46,
+        "end": 49,
+        "text": "Aya",
+        "label": "AUTHOR",
+        "score": 0.3218
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0061",
+    "text": "Trong bài viết về hoa tử đằng, bà bộc bạch về tình yêu cây cối, nói rằng nó không chỉ đến từ môi trường sống, cách nuôi dạy của cha mà còn bởi sự ganh tị khi chị của bà xuất sắc hơn trong cách nhận diện cây cối.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0062",
+    "text": "Điều đó khiến chị được cha yêu hơn, buộc bà phải phấn đấu để \"thắng\" chị.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0063",
+    "text": "Tác giả cũng nhớ về bài học của cha, rằng chỉ những đứa trẻ được tiếp xúc với cây cối và thế giới tự nhiên từ nhỏ mới biết cách sống thực sự.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0064",
+    "text": "Theo bà, nhiệm vụ của các phụ huynh là đáp ứng điều đó cũng như khuyến khích con em tìm hiểu.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0065",
+    "text": "Bởi khi biết yêu tự nhiên, ta mới có thể thành người.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0066",
+    "text": "Trong sách, Koda Aya không chọn quan sát cây vào thời điểm chúng sinh trưởng tốt nhất mà thường hướng mắt nhìn đến các cá thể ốm yếu, còi cọc, chịu tác động khốc liệt của tự nhiên, để rồi nhìn thấy ở đó những bài học.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 12,
+        "end": 20,
+        "text": "Koda Aya",
+        "label": "AUTHOR",
+        "score": 0.359
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0067",
+    "text": "Ví dụ với cây vân sam Ezo, bà thể hiện sự khâm phục khi loài này phải vượt qua điều kiện địa chất nghèo nàn của Hokkaido để sinh trưởng trên các thân cây ngã đổ.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 22,
+        "end": 25,
+        "text": "Ezo",
+        "label": "CHAR",
+        "score": 0.2776
+      },
+      {
+        "id": "E2",
+        "start": 112,
+        "end": 120,
+        "text": "Hokkaido",
+        "label": "LOC",
+        "score": 0.4817
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0068",
+    "text": "Hay trong rừng rậm, nơi ánh sáng là yếu tố quan trọng nhất, bà cũng nhìn được sự cố gắng của những cây mọc xiên vì bị cây mạnh hơn cạnh tranh.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0069",
+    "text": "Nhà văn Hiromi Kawakami, từng được đề cử tại giải Booker Quốc tế, nhận định: \"Dù sống cách đây gần một thế kỷ, văn phong của Koda Aya vẫn giữ trọn vẹn được nét tươi mới đến hôm nay.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 8,
+        "end": 23,
+        "text": "Hiromi Kawakami",
+        "label": "AUTHOR",
+        "score": 0.3625
+      },
+      {
+        "id": "E2",
+        "start": 125,
+        "end": 133,
+        "text": "Koda Aya",
+        "label": "AUTHOR",
+        "score": 0.3872
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0070",
+    "text": "Tôi tin điều này bắt nguồn từ việc bà chưa bao giờ ngừng quan sát tinh tường, lắng nghe chăm chú và suy ngẫm độc lập\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0071",
+    "text": "Koda Aya (1904-1990) là nhà văn, nhà viết tiểu luận nổi tiếng Nhật Bản.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 8,
+        "text": "Koda Aya",
+        "label": "CHAR",
+        "score": 0.3678
+      },
+      {
+        "id": "E2",
+        "start": 10,
+        "end": 14,
+        "text": "1904",
+        "label": "TIME",
+        "score": 0.2594
+      },
+      {
+        "id": "E3",
+        "start": 15,
+        "end": 19,
+        "text": "1990",
+        "label": "TIME",
+        "score": 0.3226
+      },
+      {
+        "id": "E4",
+        "start": 62,
+        "end": 70,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.402
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0072",
+    "text": "Bà là con gái thứ hai của Rohan Koda - gương mặt văn học lỗi lạc của nước Nhật.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 26,
+        "end": 36,
+        "text": "Rohan Koda",
+        "label": "AUTHOR",
+        "score": 0.4111
+      },
+      {
+        "id": "E2",
+        "start": 74,
+        "end": 78,
+        "text": "Nhật",
+        "label": "LOC",
+        "score": 0.4433
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0073",
+    "text": "Bà bắt đầu sáng tác sau khi cha qua đời, là tác giả của nhiều tiểu thuyết, bài luận, truyện ngắn.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0074",
+    "text": "Suốt sự nghiệp, nhà văn nhận nhiều giải thưởng văn học, trong đó có Giải thưởng của Viện Hàn lâm Nghệ thuật Nhật Bản và Huân chương Thụy Bảo hạng ba.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0314",
+    "text": "Tiểu thuyết \"Bệnh nhân người Anh\" của Michael Ondaatje thu hút độc giả hơn 30 năm bởi câu chuyện tình và những tổn thương thời chiến Thế chiến.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 13,
+        "end": 32,
+        "text": "Bệnh nhân người Anh",
+        "label": "WORK",
+        "score": 0.8082
+      },
+      {
+        "id": "E2",
+        "start": 38,
+        "end": 54,
+        "text": "Michael Ondaatje",
+        "label": "AUTHOR",
+        "score": 0.4962
+      },
+      {
+        "id": "E3",
+        "start": 133,
+        "end": 142,
+        "text": "Thế chiến",
+        "label": "LOC",
+        "score": 0.2424
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0315",
+    "text": "Xuất bản năm 1992, sách của nhà văn Canada Michael Ondaatje nhanh chóng gây tiếng vang và thắng Booker, một trong những giải thưởng văn chương uy tín nhất của Anh.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 13,
+        "end": 17,
+        "text": "1992",
+        "label": "TIME",
+        "score": 0.4155
+      },
+      {
+        "id": "E2",
+        "start": 43,
+        "end": 59,
+        "text": "Michael Ondaatje",
+        "label": "AUTHOR",
+        "score": 0.4542
+      },
+      {
+        "id": "E3",
+        "start": 159,
+        "end": 162,
+        "text": "Anh",
+        "label": "LOC",
+        "score": 0.505
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0316",
+    "text": "Năm 2018, tiểu thuyết được trao Golden Man Booker, danh hiệu dành cho tác phẩm xuất sắc trong 50 năm của giải.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 8,
+        "text": "2018",
+        "label": "TIME",
+        "score": 0.2701
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0317",
+    "text": "Tại Việt Nam, bản dịch mới của tiểu thuyết ra mắt độc giả trong tháng 9.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 12,
+        "text": "Việt Nam",
+        "label": "LOC",
+        "score": 0.4076
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0318",
+    "text": "Tác phẩm lấy bối cảnh một biệt thự đổ nát ở Italy vào những ngày cuối Thế chiến II.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 44,
+        "end": 49,
+        "text": "Italy",
+        "label": "LOC",
+        "score": 0.5551
+      },
+      {
+        "id": "E2",
+        "start": 80,
+        "end": 82,
+        "text": "II",
+        "label": "TIME",
+        "score": 0.2512
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0319",
+    "text": "Tại đây, bốn con người đến từ ba châu lục cùng trú ngụ, mỗi người mang một tổn thương do chiến tranh để lại.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0320",
+    "text": "\"Người bệnh\" trong tên sách là một người đàn ông bị bỏng nặng, nằm liệt giường sau một tai nạn máy bay tại biên giới Libya - Ai Cập.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 117,
+        "end": 122,
+        "text": "Libya",
+        "label": "LOC",
+        "score": 0.4287
+      },
+      {
+        "id": "E2",
+        "start": 125,
+        "end": 127,
+        "text": "Ai",
+        "label": "LOC",
+        "score": 0.336
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0321",
+    "text": "Ông được gọi là bệnh nhân người Anh nhưng thực tế là Laszlo Almásy, nhà thám hiểm Hungary.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 32,
+        "end": 35,
+        "text": "Anh",
+        "label": "LOC",
+        "score": 0.4623
+      },
+      {
+        "id": "E2",
+        "start": 53,
+        "end": 66,
+        "text": "Laszlo Almásy",
+        "label": "CHAR",
+        "score": 0.3791
+      },
+      {
+        "id": "E3",
+        "start": 82,
+        "end": 89,
+        "text": "Hungary",
+        "label": "LOC",
+        "score": 0.5126
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0322",
+    "text": "Chăm sóc ông là Hana, nữ y tá Canada.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 16,
+        "end": 20,
+        "text": "Hana",
+        "label": "CHAR",
+        "score": 0.4836
+      },
+      {
+        "id": "E2",
+        "start": 30,
+        "end": 36,
+        "text": "Canada",
+        "label": "LOC",
+        "score": 0.5225
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0323",
+    "text": "Ngôi biệt thự sau đó có thêm Caravaggio, một cựu điệp viên, cùng Kip - người Sikh đến từ Ấn Độ, chuyên gia gỡ bom mìn phục vụ quân đội Anh.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 29,
+        "end": 39,
+        "text": "Caravaggio",
+        "label": "CHAR",
+        "score": 0.3657
+      },
+      {
+        "id": "E2",
+        "start": 65,
+        "end": 68,
+        "text": "Kip",
+        "label": "CHAR",
+        "score": 0.5479
+      },
+      {
+        "id": "E3",
+        "start": 89,
+        "end": 94,
+        "text": "Ấn Độ",
+        "label": "LOC",
+        "score": 0.4353
+      },
+      {
+        "id": "E4",
+        "start": 135,
+        "end": 138,
+        "text": "Anh",
+        "label": "LOC",
+        "score": 0.4166
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0324",
+    "text": "Bốn người xa lạ chia sẻ với nhau những câu chuyện trong quãng thời gian chiến tranh sắp kết thúc.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0325",
+    "text": "Từ không gian này, Ondaatje mở rộng câu chuyện về sa mạc Bắc Phi, những cuộc thám hiểm và các mối quan hệ bị chia cắt.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 19,
+        "end": 27,
+        "text": "Ondaatje",
+        "label": "AUTHOR",
+        "score": 0.3869
+      },
+      {
+        "id": "E2",
+        "start": 57,
+        "end": 64,
+        "text": "Bắc Phi",
+        "label": "LOC",
+        "score": 0.5067
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0326",
+    "text": "Trong đó, mối tình giữa Almásy và Katharine Clifton, một phụ nữ đã có chồng, trở thành phần kịch tính nhất của tác phẩm.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 24,
+        "end": 30,
+        "text": "Almásy",
+        "label": "CHAR",
+        "score": 0.4195
+      },
+      {
+        "id": "E2",
+        "start": 34,
+        "end": 51,
+        "text": "Katharine Clifton",
+        "label": "CHAR",
+        "score": 0.3735
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0327",
+    "text": "Bệnh nhân người Anh không chỉ được đánh giá cao bởi câu chuyện tình yêu, điểm nhấn của tiểu thuyết nằm ở cách Ondaatje đan xen ký ức cá nhân với lịch sử, qua đó đặt ra câu hỏi về những gì còn lại sau khi con người bị tước đoạt quê hương, danh tính.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 16,
+        "end": 19,
+        "text": "Anh",
+        "label": "LOC",
+        "score": 0.3508
+      },
+      {
+        "id": "E2",
+        "start": 110,
+        "end": 118,
+        "text": "Ondaatje",
+        "label": "AUTHOR",
+        "score": 0.4308
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0328",
+    "text": "Văn phong là một trong những yếu tố tạo nên sức hấp dẫn của tác phẩm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0329",
+    "text": "Ondaatje viết giàu hình ảnh và nhạc tính, chú trọng những cảm giác, chi tiết nhỏ và dòng suy tưởng của nhân vật, qua đó tạo nên thế giới vừa chân thực vừa mơ hồ, nơi ký ức liên tục xen vào hiện tại.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 8,
+        "text": "Ondaatje",
+        "label": "AUTHOR",
+        "score": 0.4004
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0330",
+    "text": "Không gian trong tiểu thuyết vì thế không đơn thuần là bối cảnh.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0331",
+    "text": "Biệt thự đổ nát trở thành nơi những con người mang nỗi đau từ chiến tranh tìm đến nhau, còn sa mạc gắn với những cuộc thám hiểm, bí mật và quá khứ của Almásy.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 151,
+        "end": 157,
+        "text": "Almásy",
+        "label": "CHAR",
+        "score": 0.5101
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0332",
+    "text": "Tác giả đưa vào tác phẩm nhiều tham chiếu, từ sử ký của Herodotus đến các tác phẩm của Rudyard Kipling, Joseph Conrad.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 56,
+        "end": 65,
+        "text": "Herodotus",
+        "label": "AUTHOR",
+        "score": 0.4893
+      },
+      {
+        "id": "E2",
+        "start": 87,
+        "end": 102,
+        "text": "Rudyard Kipling",
+        "label": "AUTHOR",
+        "score": 0.5307
+      },
+      {
+        "id": "E3",
+        "start": 104,
+        "end": 117,
+        "text": "Joseph Conrad",
+        "label": "AUTHOR",
+        "score": 0.5179
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0333",
+    "text": "Những chất liệu này góp phần mở rộng thế giới của tiểu thuyết, đồng thời liên hệ các nhân vật với di sản của chủ nghĩa thực dân.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0334",
+    "text": "Cấu trúc phi tuyến tính là đặc điểm quan trọng của Bệnh nhân người Anh.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 51,
+        "end": 70,
+        "text": "Bệnh nhân người Anh",
+        "label": "WORK",
+        "score": 0.4613
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0335",
+    "text": "Câu chuyện liên tục di chuyển giữa hiện tại và quá khứ, giữa ký ức, những cơn mê sảng do morphine và dòng suy nghĩ của các nhân vật.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0336",
+    "text": "Thông tin về thân phận, các mối quan hệ và những biến cố trong quá khứ được hé lộ từng phần thay vì trình bày theo trình tự thời gian.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0337",
+    "text": "Cách kể này tạo nên chiều sâu tâm lý nhưng cũng khiến tác phẩm trở thành thử thách với một bộ phận độc giả.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0338",
+    "text": "Người đọc phải tự kết nối những mảnh ký ức và các góc nhìn khác nhau để hoàn chỉnh câu chuyện.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0339",
+    "text": "Năm 1996, Anthony Minghella chuyển thể Bệnh nhân người Anh thành phim với Ralph Fiennes, Kristin Scott Thomas, Juliette Binoche, Colin Firth và Willem Dafoe.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 8,
+        "text": "1996",
+        "label": "TIME",
+        "score": 0.3767
+      },
+      {
+        "id": "E2",
+        "start": 18,
+        "end": 27,
+        "text": "Minghella",
+        "label": "AUTHOR",
+        "score": 0.2437
+      },
+      {
+        "id": "E3",
+        "start": 39,
+        "end": 58,
+        "text": "Bệnh nhân người Anh",
+        "label": "WORK",
+        "score": 0.7403
+      },
+      {
+        "id": "E4",
+        "start": 97,
+        "end": 109,
+        "text": "Scott Thomas",
+        "label": "AUTHOR",
+        "score": 0.3215
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0340",
+    "text": "Dù có nhiều thay đổi so với nguyên tác, bộ phim vẫn nhận được đánh giá tích cực nhờ khả năng tái tạo không khí của tiểu thuyết và đưa câu chuyện tình giữa Almásy và Katharine làm trung tâm.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 155,
+        "end": 161,
+        "text": "Almásy",
+        "label": "CHAR",
+        "score": 0.5269
+      },
+      {
+        "id": "E2",
+        "start": 165,
+        "end": 174,
+        "text": "Katharine",
+        "label": "CHAR",
+        "score": 0.5218
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0341",
+    "text": "Phim đạt doanh thu khoảng 232 triệu USD toàn cầu với kinh phí khoảng 30 triệu USD, đồng thời giành chín giải Oscar, trong đó có Phim hay nhất, Đạo diễn xuất sắc cho Anthony Minghella và Nữ phụ xuất sắc cho Juliette Binoche với vai Hana.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 165,
+        "end": 182,
+        "text": "Anthony Minghella",
+        "label": "AUTHOR",
+        "score": 0.4041
+      },
+      {
+        "id": "E2",
+        "start": 206,
+        "end": 222,
+        "text": "Juliette Binoche",
+        "label": "AUTHOR",
+        "score": 0.2932
+      },
+      {
+        "id": "E3",
+        "start": 231,
+        "end": 235,
+        "text": "Hana",
+        "label": "CHAR",
+        "score": 0.4163
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0342",
+    "text": "Nhà phê bình Roger Ebert đánh giá bộ phim là tác phẩm giàu chất thơ, dẫn người xem đi qua từng lớp bí ẩn của câu chuyện trước khi để lại cảm giác về một mối tình bi kịch.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 19,
+        "end": 24,
+        "text": "Ebert",
+        "label": "AUTHOR",
+        "score": 0.2587
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0343",
+    "text": "Theo ông, đây là kiểu phim có thể xem lại lần thứ hai để nhìn thấy những chi tiết mà lần đầu người xem chưa nhận ra.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0344",
+    "text": "Thành công của tác phẩm khiến sự khác biệt giữa hai phiên bản trở thành đề tài được quan tâm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0345",
+    "text": "Trong tiểu thuyết, chuyện tình của hai người chỉ là một phần trong dòng hồi ức của Almásy.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 83,
+        "end": 89,
+        "text": "Almásy",
+        "label": "CHAR",
+        "score": 0.5054
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0346",
+    "text": "Ondaatje dành nhiều trang viết cho sự tương tác giữa bốn nhân vật ở biệt thự, câu chuyện về bản sắc, ký ức, qua đó khám phá cách những con người từng chịu tổn thương tìm đến nhau sau chiến tranh.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 8,
+        "text": "Ondaatje",
+        "label": "AUTHOR",
+        "score": 0.409
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0347",
+    "text": "Còn bộ phim tập trung hơn vào mối tình giữa Almásy và Katharine, nhấn mạnh bi kịch của hai con người bị cuốn vào những biến động của thời cuộc.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 44,
+        "end": 50,
+        "text": "Almásy",
+        "label": "CHAR",
+        "score": 0.4918
+      },
+      {
+        "id": "E2",
+        "start": 54,
+        "end": 63,
+        "text": "Katharine",
+        "label": "CHAR",
+        "score": 0.5006
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0348",
+    "text": "Trên màn ảnh, Minghella sử dụng các cảnh hồi tưởng để kể lại mối quan hệ của họ nhưng trình tự rõ ràng và giàu kịch tính hơn so với nguyên tác.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 14,
+        "end": 23,
+        "text": "Minghella",
+        "label": "CHAR",
+        "score": 0.4914
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0349",
+    "text": "Dù chọn cách kể khác nhau, hai tác phẩm cùng đặt ra câu hỏi: Điều gì còn lại của con người sau khi chiến tranh đã làm thay đổi mọi thứ?",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0350",
+    "text": "Có người mất khuôn mặt, có người mất quê hương, có người mất niềm tin.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0351",
+    "text": "Với những nhân vật của Bệnh nhân người Anh, ký ức là nguồn cơn của đau đớn, cũng là cách họ lưu giữ những gì chiến tranh không thể hoàn toàn xóa bỏ.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 23,
+        "end": 42,
+        "text": "Bệnh nhân người Anh",
+        "label": "WORK",
+        "score": 0.7867
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0352",
+    "text": "Tình yêu trong tác phẩm không tách khỏi chiến tranh, nó trở thành một lát cắt cho thấy những con người luôn khao khát được yêu thương và thấu hiểu.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0611",
+    "text": "Sách thiếu nhi mới của Nguyễn Ngọc Thuần - \"100 cái chân\" - mang thông điệp về nghĩa cử hiến tạng và tinh thần sống đẹp.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 23,
+        "end": 40,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4539
+      },
+      {
+        "id": "E2",
+        "start": 44,
+        "end": 56,
+        "text": "100 cái chân",
+        "label": "WORK",
+        "score": 0.7782
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0612",
+    "text": "Hồi đầu năm, tác giả Nguyễn Ngọc Thuần ra mắt tác phẩm bán tự truyện Vẻ đẹp của kẻ chán chường, lấy cảm hứng từ năm tháng anh điều trị bệnh hiểm nghèo.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 21,
+        "end": 38,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4201
+      },
+      {
+        "id": "E2",
+        "start": 69,
+        "end": 94,
+        "text": "Vẻ đẹp của kẻ chán chường",
+        "label": "WORK",
+        "score": 0.803
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0613",
+    "text": "Trong quá trình đó, Nguyễn Ngọc Thuần nói sáng tác nhiều tác phẩm song song.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 20,
+        "end": 37,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4388
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0614",
+    "text": "Và đến nay, 100 cái chân ra đời, đánh dấu lần anh tái xuất với thể loại thiếu nhi.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 12,
+        "end": 24,
+        "text": "100 cái chân",
+        "label": "WORK",
+        "score": 0.6139
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0615",
+    "text": "Nếu nhiều tác phẩm của Nguyễn Ngọc Thuần dành cho người trưởng thành, đa phần xoáy sâu vào những xúc cảm cá nhân nhuốm màu bi kịch, cuốn 100 cái chân hướng đến niềm hy vọng và thông điệp tích cực hơn.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 23,
+        "end": 40,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4459
+      },
+      {
+        "id": "E2",
+        "start": 137,
+        "end": 149,
+        "text": "100 cái chân",
+        "label": "WORK",
+        "score": 0.771
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0616",
+    "text": "Truyện được viết ra khi anh nhìn thấy những bệnh nhân chết não vẫn có cơ hội cứu sống những người bệnh khác.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0617",
+    "text": "Sách kể về một chú rít (rết) có 100 chân, khi mùa hạn kéo dài, khu rừng khô kiệt, chú đã cho đi lần lượt từng cái chân để các loài khác duy trì sự sống.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0618",
+    "text": "Trong quá trình đó, Rít cũng không ngừng phản tư về bản thân và những tâm trạng mà mình đang mang.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 20,
+        "end": 23,
+        "text": "Rít",
+        "label": "CHAR",
+        "score": 0.6094
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0619",
+    "text": "Là sách thiếu nhi nhưng tác phẩm có thể phù hợp độc giả nhiều độ tuổi.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0620",
+    "text": "Ở mỗi giai đoạn trải nghiệm, người đọc sẽ cảm nhận được những thông điệp khác nhau, nhưng điểm chung nhất là sự tươi đẹp của cuộc sống.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0621",
+    "text": "Về cấu trúc, 100 cái chân có màu sắc của những câu chuyện đồng thoại, dân gian, với các loài vật được nhân hóa, ban cho tiếng nói.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0622",
+    "text": "Qua những tình tiết giữa chúng, nhiều bài học được gửi gắm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0623",
+    "text": "Chẳng hạn ở đầu cuốn sách, Nguyễn Ngọc Thuần xây dựng câu chuyện giữa Rít và Sáo khi chú cho rằng: \"Những chuyến đi đã giúp chị trở nên thông thái, biết chuyện đây chuyện kia, chuyện gì cũng biết.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 27,
+        "end": 44,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.442
+      },
+      {
+        "id": "E2",
+        "start": 70,
+        "end": 73,
+        "text": "Rít",
+        "label": "CHAR",
+        "score": 0.5502
+      },
+      {
+        "id": "E3",
+        "start": 77,
+        "end": 80,
+        "text": "Sáo",
+        "label": "CHAR",
+        "score": 0.6088
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0624",
+    "text": "Lại có thể đi bất cứ đâu.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0625",
+    "text": "Không tù mù một chỗ như tôi [...] Lại là chim, nên chị có hai cánh, đỡ nhọc.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0626",
+    "text": "Không phải thu xếp cánh nào vỗ trước, cánh nào vỗ sau.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0627",
+    "text": "Muốn bay chỉ cần ra lệnh một lần.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0628",
+    "text": "Thậm chí mùa có gió, không cần phải vỗ cánh nữa.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0629",
+    "text": "Cứ nằm phè trên đám mây, chèo chèo một phát, cũng vẫn cứ bay\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0630",
+    "text": "Điều này cũng tương tự với bản chất con người, thường trực so sánh bản thân với người xung quanh mà không hề biết mỗi cá thể là một vũ trụ, hoàn toàn độc lập, có thế mạnh riêng, không thể đo đếm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0631",
+    "text": "Quả thật, sau đó Sáo cũng nói rằng: \"Không phải như thế đâu anh Rít [...] Mùa gió lốc, bay không khéo là cắm đầu xuống đất.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 17,
+        "end": 20,
+        "text": "Sáo",
+        "label": "CHAR",
+        "score": 0.5923
+      },
+      {
+        "id": "E2",
+        "start": 64,
+        "end": 67,
+        "text": "Rít",
+        "label": "CHAR",
+        "score": 0.5859
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0632",
+    "text": "Mùa mưa, cánh ướt sũng, lạnh run, vỗ cánh nặng nề.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0633",
+    "text": "Nhấc được cái cánh cứ như anh đang tập tạ ấy.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0634",
+    "text": "Như anh đang nhấc một khối tạ 10 ký\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0635",
+    "text": "Không dừng ở đó, các nhân vật như Cá Trắm, Kiến Xanh, Kiến Nâu, Kiến Vàng, Gõ Kiến cũng gửi gắm những câu chuyện riêng, về tình yêu, tình thân cũng như tinh thần sẻ chia trong cảnh khốn cùng.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 34,
+        "end": 41,
+        "text": "Cá Trắm",
+        "label": "WORK",
+        "score": 0.6834
+      },
+      {
+        "id": "E2",
+        "start": 43,
+        "end": 52,
+        "text": "Kiến Xanh",
+        "label": "WORK",
+        "score": 0.5446
+      },
+      {
+        "id": "E3",
+        "start": 54,
+        "end": 62,
+        "text": "Kiến Nâu",
+        "label": "WORK",
+        "score": 0.5142
+      },
+      {
+        "id": "E4",
+        "start": 64,
+        "end": 73,
+        "text": "Kiến Vàng",
+        "label": "WORK",
+        "score": 0.4067
+      },
+      {
+        "id": "E5",
+        "start": 75,
+        "end": 82,
+        "text": "Gõ Kiến",
+        "label": "WORK",
+        "score": 0.3507
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0636",
+    "text": "Phần nào đó, trang viết khéo léo lồng những cảnh báo về ảnh hưởng của biến đổi khí hậu, thông điệp chuẩn bị sẵn sàng cho mọi khó khăn cũng như sự kết nối, tương tác giữa các loài vật.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0637",
+    "text": "Nhưng quan trọng nhất vẫn là câu chuyện về sự hy sinh của Rít.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 58,
+        "end": 61,
+        "text": "Rít",
+        "label": "CHAR",
+        "score": 0.6069
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0638",
+    "text": "Sử dụng motif lặp lại tình tiết tương đối quen thuộc trong các câu chuyện đồng thoại, nhưng trong 100 cái chân, sự trùng lặp ấy không phải để tạo hiệu ứng tăng tiến, từ đó rút ra bài học, mà cho thấy sự cho đi thật sự đẹp đẽ.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0639",
+    "text": "Như Rít ngộ được: \"Không có sự hy sinh nào là đủ.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 7,
+        "text": "Như Rít",
+        "label": "CHAR",
+        "score": 0.31
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0640",
+    "text": "Khi cho ai đó một phần thân thể, chị sẽ có ý định cho thêm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0641",
+    "text": "Khi chị cứu một sinh vật, chị sẽ có ý định cứu thêm một sinh vật khác.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0642",
+    "text": "Rồi chị thấy rằng, cứu một sinh vật sống nào đó mới là lẽ sống của chị.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0643",
+    "text": "Chị đã hiểu được sự hy sinh quan trọng như thế nào\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0644",
+    "text": "Mượn các loài vật, Nguyễn Ngọc Thuần xoáy sâu vào nỗi lo lắng mà con người thường có bởi những quan niệm ăn sâu trong việc hiến tạng, rằng: \"Người ta cho rằng khi một ai đó chết, họ không còn ý nghĩa gì nữa.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 19,
+        "end": 36,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4695
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0645",
+    "text": "Khi mất đi, anh vẫn còn nhiều giá trị ở tay, chân, mắt, võng mạc, thậm chí cả da, xương và thận\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0646",
+    "text": "Tác giả viết thêm: \"Anh để lại cho mọi người linh hồn, để lại cho gia đình, tình yêu cho cuộc đời.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0647",
+    "text": "Anh để lại cho kẻ thù, lẫn người thân - người nhận lãnh sự hiến tặng cơ thể của anh - được sống.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0648",
+    "text": "Anh để lại cho họ lòng vị tha.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0649",
+    "text": "Anh tha thứ cho họ bằng cơ thể mình\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0650",
+    "text": "Về tác phẩm này, Nguyễn Ngọc Thuần cho biết: \"Hơn 20 năm sau Vừa nhắm mắt vừa mở cửa sổ, tôi từng nghĩ mình sẽ không viết thêm những cuốn sách như thế này nữa.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 17,
+        "end": 34,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4381
+      },
+      {
+        "id": "E2",
+        "start": 61,
+        "end": 87,
+        "text": "Vừa nhắm mắt vừa mở cửa sổ",
+        "label": "WORK",
+        "score": 0.8198
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0651",
+    "text": "Nhưng rồi tình yêu với những đứa trẻ đã giục tôi viết tiếp.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0652",
+    "text": "Đây cũng là những gì thuần khiết nhất tôi muốn gửi gắm.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0653",
+    "text": "Vào giây phút tưởng chừng tận thế, con vật đã chia sẻ thân thể của mình cho đồng loại.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0654",
+    "text": "Và nhận ra, thế giới này, sự sẻ chia không bao giờ là đủ.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0655",
+    "text": "Tôi thấy mình giống như con Rít trong câu chuyện mà bạn sắp đọc: muốn tri ân với dòng sông, muốn sẻ chia cánh rừng, với quê hương dưới tán lá, với nơi nương tựa là những đứa trẻ\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 28,
+        "end": 31,
+        "text": "Rít",
+        "label": "CHAR",
+        "score": 0.549
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0656",
+    "text": "Nhận xét về tác phẩm, nhà báo - tác giả Những truyện kỳ thú về Cọp chưa ai kể - Nguyễn Lam Điền nhận định: \"Dường như ẩn sâu bên trong những dòng chữ trong trẻo, vô tư kia lại chính là một thực thể rạc rài, xác xơ của một cá nhân tự chọn lấy bất toàn trước một hoàn cảnh vốn cũng luôn bất toàn và bị áp lực giữa lằn ranh sống - chết như vậy.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 40,
+        "end": 62,
+        "text": "Những truyện kỳ thú về",
+        "label": "WORK",
+        "score": 0.7854
+      },
+      {
+        "id": "E2",
+        "start": 63,
+        "end": 77,
+        "text": "Cọp chưa ai kể",
+        "label": "WORK",
+        "score": 0.8087
+      },
+      {
+        "id": "E3",
+        "start": 87,
+        "end": 95,
+        "text": "Lam Điền",
+        "label": "AUTHOR",
+        "score": 0.3502
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0657",
+    "text": "Nhưng quả thật, dù có thế nào đi nữa, người ta - à không, mấy nhân vật ta - cũng đến với nhau và để lại thế hệ sau một tinh thần sống - là -phải - đẹp\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0658",
+    "text": "Nhà văn Nguyễn Ngọc Thuần, 54 tuổi, quê quán Lagi (Lâm Đồng).",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 8,
+        "end": 25,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4666
+      },
+      {
+        "id": "E2",
+        "start": 45,
+        "end": 49,
+        "text": "Lagi",
+        "label": "LOC",
+        "score": 0.3885
+      },
+      {
+        "id": "E3",
+        "start": 51,
+        "end": 59,
+        "text": "Lâm Đồng",
+        "label": "LOC",
+        "score": 0.3406
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0659",
+    "text": "Anh tốt nghiệp Đại học Mỹ thuật TP HCM và hiện công tác tại báo Tuổi Trẻ TP HCM.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0660",
+    "text": "Anh là tác giả của nhiều tác phẩm dành cho đa dạng độc giả, có thể kể đến Cơ bản là buồn, Chuyện tào lao, Về cô gái này, Trên đồi cao chăn bày thiên sứ.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 74,
+        "end": 88,
+        "text": "Cơ bản là buồn",
+        "label": "WORK",
+        "score": 0.7627
+      },
+      {
+        "id": "E2",
+        "start": 90,
+        "end": 104,
+        "text": "Chuyện tào lao",
+        "label": "WORK",
+        "score": 0.7436
+      },
+      {
+        "id": "E3",
+        "start": 106,
+        "end": 119,
+        "text": "Về cô gái này",
+        "label": "WORK",
+        "score": 0.7686
+      },
+      {
+        "id": "E4",
+        "start": 121,
+        "end": 151,
+        "text": "Trên đồi cao chăn bày thiên sứ",
+        "label": "WORK",
+        "score": 0.7926
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0661",
+    "text": "Năm ngoái, anh đoạt giải Nghệ sĩ triển vọng nhất của năm tại cuộc thi Painting of the Year 2025 - do một ngân hàng tổ chức tại TP HCM.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0662",
+    "text": "Trong số nhiều tác phẩm, Vừa nhắm mắt vừa mở cửa sổ là sách nổi bật của Nguyễn Ngọc Thuần, đã được in hơn 100.000 bản, giành giải A Cuộc vận động sáng tác Văn học thiếu nhi năm 2002, giải thưởng Peter Pan - Thụy Điển 2008, giải thưởng Sách hay 2011 và nhiều giải thưởng khác.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 25,
+        "end": 51,
+        "text": "Vừa nhắm mắt vừa mở cửa sổ",
+        "label": "WORK",
+        "score": 0.8377
+      },
+      {
+        "id": "E2",
+        "start": 72,
+        "end": 89,
+        "text": "Nguyễn Ngọc Thuần",
+        "label": "AUTHOR",
+        "score": 0.4164
+      },
+      {
+        "id": "E3",
+        "start": 177,
+        "end": 181,
+        "text": "2002",
+        "label": "TIME",
+        "score": 0.4406
+      },
+      {
+        "id": "E4",
+        "start": 195,
+        "end": 216,
+        "text": "Peter Pan - Thụy Điển",
+        "label": "WORK",
+        "score": 0.5074
+      },
+      {
+        "id": "E5",
+        "start": 217,
+        "end": 221,
+        "text": "2008",
+        "label": "TIME",
+        "score": 0.3979
+      },
+      {
+        "id": "E6",
+        "start": 244,
+        "end": 248,
+        "text": "2011",
+        "label": "TIME",
+        "score": 0.3481
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0841",
+    "text": "Nhân vật nam và nữ chọn trò chuyện với Chat GPT thay vì mở lòng cùng người thân, bạn bè, trong tiểu thuyết \"Tháp đồng cảm Tokyo\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 108,
+        "end": 127,
+        "text": "Tháp đồng cảm Tokyo",
+        "label": "WORK",
+        "score": 0.739
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0842",
+    "text": "Ấn phẩm từng giành giải Akutagawa lần thứ 170 năm 2024, phát hành bản tiếng Việt giữa tháng 10.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 50,
+        "end": 54,
+        "text": "2024",
+        "label": "TIME",
+        "score": 0.3981
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0843",
+    "text": "Đây được xem là một trong những tiểu thuyết gây tranh cãi nhất lịch sử giải Akutagawa khi có 5% văn bản do Chat GPT viết.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0844",
+    "text": "Tác phẩm lấy bối cảnh nước Nhật năm 2030, xoay quanh câu chuyện của Makina Sara, nữ kiến trúc sư tài danh xây tòa tháp cho những người phạm tội đặc biệt.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 27,
+        "end": 31,
+        "text": "Nhật",
+        "label": "LOC",
+        "score": 0.4696
+      },
+      {
+        "id": "E2",
+        "start": 36,
+        "end": 40,
+        "text": "2030",
+        "label": "TIME",
+        "score": 0.3171
+      },
+      {
+        "id": "E3",
+        "start": 68,
+        "end": 79,
+        "text": "Makina Sara",
+        "label": "CHAR",
+        "score": 0.3855
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0845",
+    "text": "Cô đặt vấn đề liệu những người ta thường gọi là \"tội phạm\" có thật sự đáng trách?",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0846",
+    "text": "Makina lấy ví dụ về Jean Valjean ở tiểu thuyết Những người khốn khổ của Victor Hugo, rằng việc ăn cắp miếng bánh mì nhỏ đem về cho các cháu mình có đáng phải chịu mức phạt 5 năm, hoặc một người mẹ lấy cắp thức ăn về cho con cái đang đói lả có thể đánh đồng với các tội khác hay không.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 6,
+        "text": "Makina",
+        "label": "AUTHOR",
+        "score": 0.3876
+      },
+      {
+        "id": "E2",
+        "start": 20,
+        "end": 32,
+        "text": "Jean Valjean",
+        "label": "AUTHOR",
+        "score": 0.4267
+      },
+      {
+        "id": "E3",
+        "start": 47,
+        "end": 67,
+        "text": "Những người khốn khổ",
+        "label": "WORK",
+        "score": 0.7337
+      },
+      {
+        "id": "E4",
+        "start": 72,
+        "end": 83,
+        "text": "Victor Hugo",
+        "label": "AUTHOR",
+        "score": 0.4253
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0847",
+    "text": "Quan điểm ấy gây tranh cãi: \"Đâu là tiêu chí xem xét tội lỗi đáng hay không đáng trách? \", hoặc \"Dung túng cho tội ác có đồng nghĩa xem nhẹ nỗi đau của nạn nhân?",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0848",
+    "text": "Trong sách, điều này được cụ thể bằng nhiều cuộc biểu tình phản đối việc xây dựng tháp đồng cảm Tokyo, ngầm cho thấy nước Nhật đang bị chia rẽ từ bên trong.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 96,
+        "end": 101,
+        "text": "Tokyo",
+        "label": "LOC",
+        "score": 0.5569
+      },
+      {
+        "id": "E2",
+        "start": 122,
+        "end": 126,
+        "text": "Nhật",
+        "label": "LOC",
+        "score": 0.4403
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0849",
+    "text": "Makina Sara cũng cho rằng thay vì gọi những người như thế là \"tội phạm\" (criminal), nên thay bằng \"con người đáng thương\" (homo miserabilis).",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 6,
+        "text": "Makina",
+        "label": "CHAR",
+        "score": 0.3604
+      },
+      {
+        "id": "E2",
+        "start": 7,
+        "end": 11,
+        "text": "Sara",
+        "label": "AUTHOR",
+        "score": 0.3048
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0850",
+    "text": "Từ đó, tác giả Rie Qudan bắt đầu mở rộng phạm vi của cuốn tiểu thuyết, cho thấy nhiều sự tương đồng với tháp Babel.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 15,
+        "end": 24,
+        "text": "Rie Qudan",
+        "label": "AUTHOR",
+        "score": 0.4103
+      },
+      {
+        "id": "E2",
+        "start": 109,
+        "end": 114,
+        "text": "Babel",
+        "label": "WORK",
+        "score": 0.2056
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0851",
+    "text": "Trong Kinh Thánh, tháp Babel là công trình mà con người cao ngạo cho rằng có thể xây cao lên đến trời xanh.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 6,
+        "end": 16,
+        "text": "Kinh Thánh",
+        "label": "WORK",
+        "score": 0.2268
+      },
+      {
+        "id": "E2",
+        "start": 23,
+        "end": 28,
+        "text": "Babel",
+        "label": "CHAR",
+        "score": 0.2286
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0852",
+    "text": "Nhìn thấy điều ấy, Chúa đã trừng phạt người trần bằng cách khiến cho mỗi người nói một ngôn ngữ khác nhau, làm kế hoạch không thể thực hiện.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0853",
+    "text": "Tháp đồng cảm Tokyo cũng có dáng dấp của tháp Babel khi là tòa nhà cao đến 70 tầng, nơi mà người dân Tokyo ở bất cứ đâu cũng có thể nhìn thấy.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 14,
+        "end": 19,
+        "text": "Tokyo",
+        "label": "LOC",
+        "score": 0.5662
+      },
+      {
+        "id": "E2",
+        "start": 46,
+        "end": 51,
+        "text": "Babel",
+        "label": "LOC",
+        "score": 0.2183
+      },
+      {
+        "id": "E3",
+        "start": 101,
+        "end": 106,
+        "text": "Tokyo",
+        "label": "LOC",
+        "score": 0.5982
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0854",
+    "text": "Ngoài ra, điểm tương đồng giữa hai công trình kể trên là sự bất đồng về ngôn ngữ.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0855",
+    "text": "Cụ thể, Makina Sara có lúc khó chịu với cái tên Sympathy Tower Tokyo đậm tính Tây phương thay vì Đông kinh đô đồng cảm tháp thuần chất Nhật Bản.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 8,
+        "end": 14,
+        "text": "Makina",
+        "label": "CHAR",
+        "score": 0.4461
+      },
+      {
+        "id": "E2",
+        "start": 15,
+        "end": 19,
+        "text": "Sara",
+        "label": "CHAR",
+        "score": 0.2821
+      },
+      {
+        "id": "E3",
+        "start": 48,
+        "end": 62,
+        "text": "Sympathy Tower",
+        "label": "WORK",
+        "score": 0.3875
+      },
+      {
+        "id": "E4",
+        "start": 63,
+        "end": 68,
+        "text": "Tokyo",
+        "label": "LOC",
+        "score": 0.457
+      },
+      {
+        "id": "E5",
+        "start": 97,
+        "end": 106,
+        "text": "Đông kinh",
+        "label": "WORK",
+        "score": 0.4846
+      },
+      {
+        "id": "E6",
+        "start": 135,
+        "end": 143,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.4971
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0856",
+    "text": "Rie Qudan cho biết bản thân lấy cảm hứng từ thực tế giới trẻ Nhật Bản ngày càng thích dùng Romaji - bảng chữ cái Latin được sử dụng để viết tiếng Nhật thay vì Hiragana, Katakana hay chữ Kanji truyền thống có quá nhiều nét.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 9,
+        "text": "Rie Qudan",
+        "label": "AUTHOR",
+        "score": 0.3167
+      },
+      {
+        "id": "E2",
+        "start": 61,
+        "end": 69,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.4284
+      },
+      {
+        "id": "E3",
+        "start": 91,
+        "end": 97,
+        "text": "Romaji",
+        "label": "AUTHOR",
+        "score": 0.251
+      },
+      {
+        "id": "E4",
+        "start": 169,
+        "end": 177,
+        "text": "Katakana",
+        "label": "AUTHOR",
+        "score": 0.2269
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0857",
+    "text": "Việc này phần nào phản ánh sự thay đổi bên trong nước Nhật với khác biệt giữa các thế hệ.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 54,
+        "end": 58,
+        "text": "Nhật",
+        "label": "LOC",
+        "score": 0.4836
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0858",
+    "text": "Qua đó, tác giả ngụ ý văn hóa cổ truyền của Nhật Bản đang đứng trước nguy cơ \"pha tạp\" với sự xuất hiện, ảnh hưởng ngày càng nhiều từ phương Tây.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 44,
+        "end": 52,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.4228
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0859",
+    "text": "Nổi tiếng là đất nước phát triển nhưng giới trẻ ở đây cũng phải đối mặt nhiều vấn đề như cô đơn, kiệt sức, trầm cảm hay bị đồng nhất, triệt tiêu cá tính.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0860",
+    "text": "Trong sách, thông qua nhân vật Makina Sara và Tokuto - chàng trai mà Makina thấy bị cuốn hút ở một cuộc gặp tình cờ, Rie Qudan đã tái hiện điều này.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 31,
+        "end": 42,
+        "text": "Makina Sara",
+        "label": "CHAR",
+        "score": 0.4868
+      },
+      {
+        "id": "E2",
+        "start": 46,
+        "end": 52,
+        "text": "Tokuto",
+        "label": "CHAR",
+        "score": 0.5283
+      },
+      {
+        "id": "E3",
+        "start": 69,
+        "end": 75,
+        "text": "Makina",
+        "label": "CHAR",
+        "score": 0.3572
+      },
+      {
+        "id": "E4",
+        "start": 117,
+        "end": 126,
+        "text": "Rie Qudan",
+        "label": "AUTHOR",
+        "score": 0.3939
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0861",
+    "text": "Chẳng hạn, Tokuto làm nhân viên bán hàng của một cửa hàng thời trang cao cấp.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 11,
+        "end": 17,
+        "text": "Tokuto",
+        "label": "CHAR",
+        "score": 0.5469
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0862",
+    "text": "Dù lương không cao, phải trọ trong căn phòng mà nhà bếp, phòng ngủ, phòng khách chung một không gian, anh vẫn mua sản phẩm của công ty.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0863",
+    "text": "Makina Sara là kiến trúc sư độc lập, tài giỏi, thoát khỏi định kiến truyền thống rằng phụ nữ phải ở nhà, chăm sóc chồng con thay vì có sự nghiệp riêng.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 6,
+        "text": "Makina",
+        "label": "CHAR",
+        "score": 0.4567
+      },
+      {
+        "id": "E2",
+        "start": 7,
+        "end": 11,
+        "text": "Sara",
+        "label": "AUTHOR",
+        "score": 0.2836
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0864",
+    "text": "Tuy nhiên để đạt được điều này, cô liên tục phải đối mặt những thách thức, nỗi lo.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0865",
+    "text": "Thay vì chia sẻ với người thân, bạn bè, Tokuto và Makina Sara chỉ chờ đợi những câu trả lời không cảm xúc từ Chat GPT.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 40,
+        "end": 46,
+        "text": "Tokuto",
+        "label": "CHAR",
+        "score": 0.5147
+      },
+      {
+        "id": "E2",
+        "start": 50,
+        "end": 56,
+        "text": "Makina",
+        "label": "CHAR",
+        "score": 0.5206
+      },
+      {
+        "id": "E3",
+        "start": 57,
+        "end": 61,
+        "text": "Sara",
+        "label": "AUTHOR",
+        "score": 0.2853
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0866",
+    "text": "Ngoài hai nhân vật, còn hàng vạn người cũng đang bị mất kết nối với xã hội.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0867",
+    "text": "Để cho thấy sự khác biệt giữa máy móc và con người, tác giả trích dẫn những gì Chat GPT trả lời Makina Sara và Tokuto trong cuốn sách.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 96,
+        "end": 107,
+        "text": "Makina Sara",
+        "label": "CHAR",
+        "score": 0.3482
+      },
+      {
+        "id": "E2",
+        "start": 111,
+        "end": 117,
+        "text": "Tokuto",
+        "label": "CHAR",
+        "score": 0.4561
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0868",
+    "text": "Ban giám khảo giải Akutagawa lần thứ 170 nhận định tác phẩm của Rie Qudan hoàn hảo, khó tìm ra lỗi, cho rằng đây là \"một tiểu thuyết vô cùng thú vị và mang tính giải trí cao, khơi gợi những cuộc tranh luận cần thiết\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 64,
+        "end": 73,
+        "text": "Rie Qudan",
+        "label": "AUTHOR",
+        "score": 0.4694
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0869",
+    "text": "Tờ New York Times cho biết tác giả đã \"phản ánh thế giới hiện tại một cách khéo léo, trong đó trí tuệ nhân tạo can thiệp vào cách ta nghĩ, quyết định, viết và cất tiếng\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0870",
+    "text": "Financial Times cũng cho rằng Tháp đồng cảm Tokyo là một \"câu chuyện ngụ ngôn kỳ ảo, chứa đựng những nhân vật phức tạp, liên tục tranh luận và đầy châm biếm\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 30,
+        "end": 49,
+        "text": "Tháp đồng cảm Tokyo",
+        "label": "WORK",
+        "score": 0.695
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0871",
+    "text": "Rie Qudan, 35 tuổi, sinh tại Saitama, Nhật Bản.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 9,
+        "text": "Rie Qudan",
+        "label": "AUTHOR",
+        "score": 0.3777
+      },
+      {
+        "id": "E2",
+        "start": 29,
+        "end": 36,
+        "text": "Saitama",
+        "label": "LOC",
+        "score": 0.3683
+      },
+      {
+        "id": "E3",
+        "start": 38,
+        "end": 46,
+        "text": "Nhật Bản",
+        "label": "LOC",
+        "score": 0.3971
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0872",
+    "text": "Năm 2021, cô ra mắt văn đàn với tác phẩm Âm nhạc tồi, đoạt Giải Văn học Bungakukai lần thứ 126 dành cho tác giả mới.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 4,
+        "end": 8,
+        "text": "2021",
+        "label": "TIME",
+        "score": 0.3647
+      },
+      {
+        "id": "E2",
+        "start": 41,
+        "end": 52,
+        "text": "Âm nhạc tồi",
+        "label": "WORK",
+        "score": 0.5096
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0873",
+    "text": "Tác phẩm Schoolgirl phát hành cùng năm đó được đề cử Giải thưởng Akutagawa lần thứ 166 và Giải thưởng Mishima Yukio lần thứ 35.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 9,
+        "end": 19,
+        "text": "Schoolgirl",
+        "label": "WORK",
+        "score": 0.6056
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0874",
+    "text": "Tháng 3/2023, cũng với tác phẩm này, tác giả đoạt Giải Nghệ thuật tuyển chọn dành cho nghệ sĩ mới lần thứ 73.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 8,
+        "end": 12,
+        "text": "2023",
+        "label": "TIME",
+        "score": 0.4087
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0969",
+    "text": "Tác giả Ngọc Trần viết về những cô gái bị lừa bán sang Trung Quốc, chịu tủi nhục thể xác lẫn tinh thần, trong \"Chuyện của mặt trời\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 8,
+        "end": 17,
+        "text": "Ngọc Trần",
+        "label": "AUTHOR",
+        "score": 0.4028
+      },
+      {
+        "id": "E2",
+        "start": 55,
+        "end": 65,
+        "text": "Trung Quốc",
+        "label": "LOC",
+        "score": 0.4727
+      },
+      {
+        "id": "E3",
+        "start": 111,
+        "end": 130,
+        "text": "Chuyện của mặt trời",
+        "label": "WORK",
+        "score": 0.7628
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0970",
+    "text": "Ngọc Trần cho biết viết tiểu thuyết trên điện thoại trong những đêm mất ngủ, lấy cảm hứng từ kỷ niệm thời thơ ấu, về người hàng xóm bị bán sang Trung Quốc của chị.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 9,
+        "text": "Ngọc Trần",
+        "label": "CHAR",
+        "score": 0.443
+      },
+      {
+        "id": "E2",
+        "start": 144,
+        "end": 154,
+        "text": "Trung Quốc",
+        "label": "LOC",
+        "score": 0.4234
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0971",
+    "text": "\"Đó là những ám ảnh về số phận, làng quê với những con người hạn chế về tri thức, cô gái tuổi mới lớn cảm tính trong tình yêu, dẫn đến câu chuyện đau lòng\", tác giả nói.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0972",
+    "text": "Để viết tác phẩm, chị còn tìm hiểu thông tin qua nhiều bài báo về nạn buôn người.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0973",
+    "text": "Tác phẩm khắc họa số phận của những phụ nữ bị lừa bán ra nước ngoài.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0974",
+    "text": "Nhân vật chính là Ngoãn, cô gái quê rời làng với ước mơ về hạnh phúc bên người yêu tên Dương.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 18,
+        "end": 23,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.5898
+      },
+      {
+        "id": "E2",
+        "start": 87,
+        "end": 92,
+        "text": "Dương",
+        "label": "CHAR",
+        "score": 0.4961
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0975",
+    "text": "Song, cô bị lừa sang Trung Quốc, vùng rừng núi, dân cư thưa thớt, đi lại khó khăn, nơi \"lạc đường coi như chỉ có bỏ mạng, cảnh sát không quan tâm đến những người được mua về\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 21,
+        "end": 31,
+        "text": "Trung Quốc",
+        "label": "LOC",
+        "score": 0.4365
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0976",
+    "text": "Cô như món hàng mặc người khác ra giá, trao tay.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0977",
+    "text": "Ngoãn bị bán cho một gia đình, theo lời người trong làng là \"xui xẻo nhất vì rơi vào nhà đó\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 5,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.6543
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0978",
+    "text": "Cô trở thành công cụ tình dục, có nhiệm vụ sinh con nối dõi cho ba người đàn ông: lão Tu Kiệt - người đàn ông góa vợ và con trai Anh Kiệt, từng đánh vợ đến mức cô phải bỏ đi, Hào Kiệt - người con trai út không bình thường, bị ngớ ngẩn.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 86,
+        "end": 93,
+        "text": "Tu Kiệt",
+        "label": "CHAR",
+        "score": 0.5832
+      },
+      {
+        "id": "E2",
+        "start": 129,
+        "end": 132,
+        "text": "Anh",
+        "label": "CHAR",
+        "score": 0.6289
+      },
+      {
+        "id": "E3",
+        "start": 133,
+        "end": 137,
+        "text": "Kiệt",
+        "label": "CHAR",
+        "score": 0.3034
+      },
+      {
+        "id": "E4",
+        "start": 175,
+        "end": 183,
+        "text": "Hào Kiệt",
+        "label": "CHAR",
+        "score": 0.6036
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0979",
+    "text": "Vì sinh ra con gái, đứa trẻ bị đem đi cho.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0980",
+    "text": "Ngoãn sống những ngày khốn khổ: \"Chỉ cần nhắm mắt, khuôn mặt bé xíu, đôi mắt nhắm nghiền, chóp mũi có mấy mụn trắng và đôi môi hồng chóp chép của đứa con gái nhỏ lại rõ ràng ngay trước mắt\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0981",
+    "text": "Theo tác giả, đây cũng là chi tiết khiến chị dằn vặt nhất.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0982",
+    "text": "Kết cấu đồng hiện là điểm sáng: hiện tại u ám của Ngoãn đối lập những mảnh hồi ức trong trẻo về làng quê, tình chị em, khát vọng đời thường.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 50,
+        "end": 55,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.6375
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0983",
+    "text": "Những phụ nữ có số phận éo le nương tựa vào nhau, dành tình cảm thân thiết như người thân ruột thịt.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0984",
+    "text": "Hơn 10 năm lưu lạc nơi đất khách quê người với những đau đớn, tủi nhục, có lúc nhân vật tuyệt vọng muốn được giải thoát.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0985",
+    "text": "\"Có những đêm, Ngoãn tự biên tự diễn một vở kịch, lần lượt đổi vai từ mẹ sang chị Ngoan, sang Dương rồi tới mình, cho các nhân vật trách cứ, yêu thương, vỗ về nhau, để giữ mình khỏi phát điên\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 15,
+        "end": 20,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.5723
+      },
+      {
+        "id": "E2",
+        "start": 82,
+        "end": 87,
+        "text": "Ngoan",
+        "label": "CHAR",
+        "score": 0.4626
+      },
+      {
+        "id": "E3",
+        "start": 94,
+        "end": 99,
+        "text": "Dương",
+        "label": "CHAR",
+        "score": 0.5678
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0986",
+    "text": "Song, lời khuyên của chị Lan - cùng là \"vợ mua\" - khiến cô thấm thía: \"Chết không phải điều dễ dàng.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 25,
+        "end": 28,
+        "text": "Lan",
+        "label": "CHAR",
+        "score": 0.4193
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0987",
+    "text": "Em còn mong được về lại quê nhà, còn đau đáu về số phận đứa trẻ, em còn phải sống.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0988",
+    "text": "Chết là mệt quá mà dừng lại.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0989",
+    "text": "Sống là dù chân chảy máu vẫn phải bước về phía trước.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0990",
+    "text": "Để chết cần can đảm nhưng để sống cần mạnh mẽ hơn gấp bội\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0991",
+    "text": "Thế nhưng, khi có cơ hội trở về quê hương, cuộc đời lần nữa xô đẩy khiến Ngoãn \"bầm dập\".",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 73,
+        "end": 78,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.6336
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0992",
+    "text": "Mẹ mất, người yêu trở thành anh rể, hắn cũng chính là nguồn cơn của những bất hạnh cuộc đời cô.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0993",
+    "text": "Giữa bi kịch chồng chất, Ngoãn nghĩ đến chuyện trả thù, cô lừa bán Hồng, con gái của Dương và chị gái.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 25,
+        "end": 30,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.5973
+      },
+      {
+        "id": "E2",
+        "start": 67,
+        "end": 71,
+        "text": "Hồng",
+        "label": "CHAR",
+        "score": 0.5536
+      },
+      {
+        "id": "E3",
+        "start": 85,
+        "end": 90,
+        "text": "Dương",
+        "label": "CHAR",
+        "score": 0.5762
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0994",
+    "text": "Song, khoảnh khắc lương tri lên tiếng đã níu cô lại: \"Bố nó khốn nạn, nhưng nếu tôi bán nó, tôi còn khốn nạn hơn\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0995",
+    "text": "Cái giá của sự thức tỉnh là mạng sống.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0996",
+    "text": "Tác giả nói từng hướng đến một cái kết có hậu, song \"bản thân tác phẩm có đời sống riêng, người viết phải đi theo dòng chảy đó\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0997",
+    "text": "Theo chị, phần ngoại truyện về con gái Ngoãn mở ra một tương lai tươi sáng hơn, hướng con người tin vào cái thiện.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 39,
+        "end": 44,
+        "text": "Ngoãn",
+        "label": "CHAR",
+        "score": 0.6091
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_0998",
+    "text": "Tác phẩm có diễn biến dồn dập, văn phong mộc mạc, sắc sảo trong miêu tả tâm lý nhân vật.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_0999",
+    "text": "Sách gửi gắm thông điệp: để trái tim và sự lương thiện soi rọi cho cuộc đời, \"dù trong hoàn cảnh nào cũng không để kẻ khác cướp mất ánh sáng, nhấn chìm trong sự tăm tối thù hận.",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_1000",
+    "text": "Đời này có ai không sai chứ?",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_1001",
+    "text": "Nếu ta giữ lại được ánh sáng, ta còn có thứ soi đường để trở về\".",
+    "entities": []
+  },
+  {
+    "sentence_id": "LIT_1002",
+    "text": "Ngọc Trần từng là nhà báo trong lĩnh vực văn hóa, giải trí.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 0,
+        "end": 9,
+        "text": "Ngọc Trần",
+        "label": "CHAR",
+        "score": 0.3962
+      }
+    ]
+  },
+  {
+    "sentence_id": "LIT_1003",
+    "text": "Ngoài tập truyện ngắn đầu tay Ngày mai có khi là kiếp sau (2021), chị có tác phẩm giành giải ba cuộc thi của báo Người lao động, đăng trong tuyển tập cùng tên, tác phẩm được tuyển chọn vào tập truyện ngắn Cánh chim tự do của tổ chức phi chính phủ CSAGA, đăng tải truyện ngắn, thơ trên báo Văn nghệ Việt Nam, Văn nghệ TP HCM, Phụ nữ Thủ đô.",
+    "entities": [
+      {
+        "id": "E1",
+        "start": 30,
+        "end": 57,
+        "text": "Ngày mai có khi là kiếp sau",
+        "label": "WORK",
+        "score": 0.8286
+      },
+      {
+        "id": "E2",
+        "start": 59,
+        "end": 63,
+        "text": "2021",
+        "label": "TIME",
+        "score": 0.3535
+      },
+      {
+        "id": "E3",
+        "start": 205,
+        "end": 220,
+        "text": "Cánh chim tự do",
+        "label": "WORK",
+        "score": 0.6823
+      }
+    ]
+  }
+]
